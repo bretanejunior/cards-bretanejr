@@ -1039,3 +1039,116 @@ Foi desse artigo que nasceu o Código de Defesa do Consumidor, em 1990: a lei qu
 Conteúdo informativo. Cada caso exige análise individual.
 
 #constituicao #direitodoconsumidor #cdc #frasesdodireito #cidadania #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P55 · Semana 10 · Quarta — Piso dos professores: o que o STF decidiu.
+**Formato:** Carrossel · **Área:** Servidor Público e Concursos  
+**Imagens:** P55_01.png, P55_02.png, P55_03.png, P55_04.png, P55_05.png, P55_06.png
+
+**Legenda:**
+
+Professor da rede pública: o STF decidiu como o piso deve ser pago.
+
+No dia 26 de novembro, o Supremo fixou que estados e municípios devem seguir o valor atualizado do piso nacional e que, se não reajustarem até o fim do ano, a Justiça pode mandar pagar. O piso vale para o vencimento inicial; os reflexos na carreira dependem da lei de cada ente. E os professores temporários passam a ter direito ao piso a partir de janeiro de 2027 onde ele ainda não é pago.
+
+➡️ Arraste e entenda cada ponto.
+📌 Salve e mande no grupo dos professores da sua escola.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#pisodosprofessores #professor #magisterio #stf #servidorpublico #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Professor, o STF decidiu sobre o seu piso.” · MEIO: piso atualizado é obrigatório + Justiça pode mandar pagar se não reajustar + temporários a partir de 2027 · FINAL: “Confere seu contracheque e manda pros colegas.”
+
+## P56 · Semana 10 · Quinta — Proteção veicular negou o conserto? O STJ limitou as negativas.
+**Formato:** Carrossel · **Área:** Direito do Consumidor  
+**Imagens:** P56_01.png, P56_02.png, P56_03.png, P56_04.png, P56_05.png, P56_06.png
+
+**Legenda:**
+
+Tem proteção veicular por associação? Uma decisão do STJ mudou o jogo.
+
+A 3ª Turma entendeu que o CDC se aplica a essas associações e considerou abusivas as cláusulas que cortam a cobertura automaticamente por não avisar o acidente em 30 minutos ou por sair do local. Comunicar o acidente continua sendo obrigação do associado, mas a negativa não pode ser automática.
+
+➡️ Arraste e veja o que fazer.
+🚗🏍️ Compartilhe com motoristas, motoboys e entregadores.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#protecaoveicular #associacao #direitodoconsumidor #stj #motorista #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “A proteção veicular negou porque você não avisou em 30 minutos?” · MEIO: CDC se aplica + cláusula dos 30 minutos é abusiva + sair do local não tira a cobertura · FINAL: “Pede a negativa por escrito e salva esse vídeo.”
+
+## P57 · Semana 10 · Sexta — Dá para cancelar o débito automático do empréstimo? O STJ vai decidir.
+**Formato:** Post único · **Área:** Direito Bancário  
+**Imagens:** P57_01.png
+
+**Legenda:**
+
+O banco desconta a parcela do empréstimo direto da sua conta? O STJ vai decidir se você pode cancelar essa autorização.
+
+Hoje há decisões dos dois lados: uma Turma entende que o correntista pode revogar o débito automático; outra só admite com justa causa. A 2ª Seção vai dar a palavra final, e os recursos estão suspensos. Isso não vale para o consignado em folha, que tem regra própria.
+
+📌 Salve e acompanhe.
+💬 O banco já descontou da sua conta mais do que você esperava? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#debitoautomatico #emprestimo #direitobancario #stj #superendividamento #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P58 · Semana 10 · Sábado — Desconto de associação no benefício do INSS? Há acordo para devolver.
+**Formato:** Post único · **Área:** Direito Previdenciário  
+**Imagens:** P58_01.png
+
+**Legenda:**
+
+Aposentado ou pensionista: olhe o seu extrato do INSS.
+
+Milhares de beneficiários tiveram descontos de associações sem autorização. O STF homologou um acordo para devolver esses valores, e quem ainda não contestou pode fazer isso pelo Meu INSS ou pela Central 135. Desconfie de quem cobra para “liberar” a devolução.
+
+📌 Salve e confira o extrato dos seus pais e avós.
+🔁 Compartilhe no grupo da família.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#inss #descontoindevido #aposentado #pensionista #previdenciario #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P59 · Semana 11 · Segunda — Comprou na Black Friday e se arrependeu? Veja seus 7 dias.
+**Formato:** Post único · **Área:** Direito do Consumidor  
+**Imagens:** P59_01.png
+
+**Legenda:**
+
+Passou a Black Friday e bateu o arrependimento? A lei pode estar do seu lado.
+
+O direito de arrependimento vale para compras feitas fora do estabelecimento, como na internet: são 7 dias a partir da compra ou do recebimento do produto, com devolução integral do que foi pago. Faça o pedido por escrito e guarde o protocolo.
+
+📌 Salve para as compras de fim de ano.
+💬 Já desistiu de uma compra online? Conta como foi.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#blackfriday #direitodearrependimento #comprasonline #direitodoconsumidor #cdc #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## S11 · Semana 10 · Quinta (story) — Verdadeiro ou falso: o direito de arrependimento de 7 dias vale também para compras feitas na loja física.
+**Formato:** Story · **Área:** Quiz  
+**Imagens:** S11_01.png, S11_02.png
+
+**Legenda:**
+
+(Story) Use a figurinha de QUIZ. No story seguinte, revele a resposta e direcione para o post P59.
+
+## P60 · Semana 11 · Terça — Constituição: acesso à Justiça (art. 5º, XXXV)
+**Formato:** Post único · **Área:** Frases do Direito  
+**Imagens:** P60_01.png
+
+**Legenda:**
+
+Esse é o princípio do acesso à Justiça: nenhuma lei pode impedir você de levar ao Judiciário uma lesão ou ameaça ao seu direito.
+
+É por causa dele que qualquer cidadão pode questionar uma decisão de banco, empresa, plano de saúde ou do próprio Poder Público.
+
+💬 Você conhecia esse direito? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#constituicao #acessoajustica #direitosfundamentais #frasesdodireito #cidadania #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
