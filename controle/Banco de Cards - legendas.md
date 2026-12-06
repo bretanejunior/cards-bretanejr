@@ -1152,3 +1152,120 @@ Esse é o princípio do acesso à Justiça: nenhuma lei pode impedir você de le
 Conteúdo informativo. Cada caso exige análise individual.
 
 #constituicao #acessoajustica #direitosfundamentais #frasesdodireito #cidadania #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+
+## P61 · Semana 11 · Quarta — Revisão do benefício do INSS: o prazo é de 10 anos, e pedir de novo não reinicia.
+**Formato:** Post único · **Área:** Direito Previdenciário  
+**Imagens:** P61_01.png
+
+**Legenda:**
+
+Acha que a sua aposentadoria foi calculada errado? Fique de olho no calendário.
+
+O STJ decidiu que o prazo para revisar um benefício do INSS é de 10 anos e que fazer um novo pedido ao INSS não abre um novo prazo. Quem recebe há quase 10 anos e desconfia do valor deve buscar orientação logo, com a carta de concessão e o CNIS em mãos. Ainda falta a publicação do acórdão, que pode trazer detalhes sobre os processos em andamento.
+
+📌 Salve e confira há quanto tempo você recebe.
+🔁 Compartilhe com os aposentados da família.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#revisaodeaposentadoria #inss #aposentado #previdenciario #stj #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P62 · Semana 11 · Quinta — Casou ou vive em união depois dos 70? Veja o regime de bens.
+**Formato:** Carrossel · **Área:** Direito de Família  
+**Imagens:** P62_01.png, P62_02.png, P62_03.png, P62_04.png, P62_05.png, P62_06.png
+
+**Legenda:**
+
+Casamento ou união estável depois dos 70 anos: quem fica com os bens?
+
+O STF passou a permitir que o casal com mais de 70 anos escolha o regime de bens por escritura pública. Mas o STJ deixou claro que essa mudança não vale para uniões que já tinham terminado antes da decisão. E atenção: quem ficou viúvo e ainda não fez o inventário do casamento anterior pode ter a nova união presa à separação obrigatória.
+
+➡️ Arraste e entenda.
+📌 Salve e mande para quem está planejando casar ou formalizar a união.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#regimedebens #uniaoestavel #casamento #idosos #direitodefamilia #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Casou depois dos 70? O regime de bens pode não ser o que você pensa.” · MEIO: STF permitiu escolher por escritura + STJ: não vale para uniões já encerradas + viúvo sem inventário · FINAL: “Planeja com escritura e salva esse vídeo.”
+
+## S12 · Semana 11 · Quinta (story) — Verdadeiro ou falso: fazer um novo pedido ao INSS reinicia o prazo de 10 anos para revisar a aposentadoria.
+**Formato:** Story · **Área:** Quiz  
+**Imagens:** S12_01.png, S12_02.png
+
+**Legenda:**
+
+(Story) Use a figurinha de QUIZ. No story seguinte, revele a resposta e direcione para o post P61.
+
+## P63 · Semana 11 · Sexta — O número do banco apareceu na tela? Pode ser golpe.
+**Formato:** Carrossel · **Área:** Golpes e Fraudes  
+**Imagens:** P63_01.png, P63_02.png, P63_03.png, P63_04.png, P63_05.png, P63_06.png
+
+**Legenda:**
+
+Seu celular mostrou o número do banco. Ainda assim pode ser golpe.
+
+Criminosos conseguem falsificar o número que aparece na tela e se passar pela central do banco. O roteiro é sempre parecido: compra suspeita, PIX estranho e um pedido de senha, código ou transferência. Banco nenhum pede isso por telefone. Na dúvida, desligue e ligue você mesmo para o número oficial.
+
+➡️ Arraste e veja como se proteger.
+🔁 Compartilhe com seus pais e avós: eles são os alvos preferidos.
+💬 Já recebeu uma ligação assim? Conte nos comentários.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#golpe #falsacentral #golpedobanco #fraudebancaria #pix #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “O número do banco apareceu na tela… e mesmo assim era golpe.” · MEIO: spoofing falsifica o número + banco nunca pede senha, código ou PIX de teste + desligue e ligue você · FINAL: “Manda esse vídeo pros seus pais agora.”
+
+## P64 · Semana 11 · Sábado — Foi nomeado muito tempo depois do resultado? Você precisa ser avisado pessoalmente.
+**Formato:** Post único · **Área:** Servidor Público e Concursos  
+**Imagens:** P64_01.png
+
+**Legenda:**
+
+Aprovado em concurso: a sua nomeação pode sair quando você nem está mais olhando o Diário Oficial.
+
+O STJ tem entendido que, se a convocação acontece muito tempo depois do resultado, a Administração precisa avisar o candidato pessoalmente. Sem esse aviso, a nomeação tornada sem efeito por falta de posse pode ser questionada. Mantenha seus dados atualizados no órgão e acompanhe as publicações.
+
+📌 Salve e mande para quem está aguardando nomeação.
+💬 Você está em cadastro de reserva? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#concursopublico #nomeacao #posse #concurseiro #servidorpublico #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P65 · Semana 12 · Segunda — Plano “empresarial” só com a família? Pode ser um falso coletivo.
+**Formato:** Carrossel · **Área:** Direito à Saúde  
+**Imagens:** P65_01.png, P65_02.png, P65_03.png, P65_04.png, P65_05.png, P65_06.png
+
+**Legenda:**
+
+Abriu um CNPJ só para contratar plano de saúde mais barato? Leia isto.
+
+Muitas famílias contratam plano “empresarial” por meio de um pequeno CNPJ. Depois vêm reajustes altos, bem acima do teto da ANS, ou até o cancelamento do contrato. O STJ tem reconhecido que, quando o plano é usado só pela família, ele pode ser tratado como familiar, com reajustes limitados aos índices da ANS.
+
+➡️ Arraste e confira o seu contrato.
+📌 Salve e compartilhe com quem tem plano por CNPJ ou MEI.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#planodesaude #falsocoletivo #reajuste #ans #direitoasaude #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Seu plano de saúde é empresarial, mas só a sua família usa?” · MEIO: falso coletivo + reajuste acima do teto da ANS + STJ aplica regras de plano familiar · FINAL: “Pega o contrato e os boletos e salva esse vídeo.”
+
+## P66 · Semana 12 · Terça — Constituição: intimidade, honra e imagem (art. 5º, X)
+**Formato:** Post único · **Área:** Frases do Direito  
+**Imagens:** P66_01.png
+
+**Legenda:**
+
+Sua intimidade, sua honra e sua imagem são protegidas pela Constituição.
+
+É esse artigo que fundamenta a proteção contra exposição indevida, vazamento de dados, uso de foto sem autorização e ofensas na internet. Quem viola esses direitos pode ter de indenizar.
+
+💬 Você já viu sua imagem usada sem autorização? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#constituicao #direitoaimagem #privacidade #frasesdodireito #direitodigital #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
