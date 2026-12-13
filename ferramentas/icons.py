@@ -61,7 +61,7 @@ AREA_ICON = {
  "Direito Previdenciário": "ampulheta", "Direito de Família": "familia", "Servidor Público e Concursos": "coluna",
  "Direito à Saúde": "coracao", "Sucessões": "documento", "Direito Eclesiástico": "igreja",
  "Direito Imobiliário": "casa", "Associações e Cooperativas": "aperto", "Direito Administrativo": "coluna",
- "Enquete": "pergunta", "Motoristas e Entregadores": "carro", "Direito Digital": "celular", "Golpes e Fraudes": "escudo", "Propriedade Intelectual": "registro", "Direito do Passageiro": "aviao", "Direito do Trabalho": "ampulheta", "Locação de Veículos": "moto", "Superendividamento": "banco", "Caixa de perguntas": "pergunta", "Quiz": "balanca", "Dica rápida": "lampada",
+ "Enquete": "pergunta", "Motoristas e Entregadores": "carro", "Direito Digital": "celular", "Golpes e Fraudes": "escudo", "Propriedade Intelectual": "registro", "Direito do Passageiro": "aviao", "Direito do Trabalho": "ampulheta", "Locação de Veículos": "moto", "Superendividamento": "banco", "Caixa de perguntas": "pergunta", "Quiz": "balanca", "Dica rápida": "lampada", "Violência Doméstica": "escudo",
 }
 
 def svg(name, size=200, w=3, color="currentColor", style=""):

@@ -77,3 +77,11 @@ P63;11;Sexta;Carrossel;Golpes e Fraudes;O número do banco apareceu na tela? Pod
 P64;11;Sábado;Post único;Servidor Público e Concursos;Foi nomeado muito tempo depois do resultado? Você precisa ser avisado pessoalmente.;P64_01.png;disponível;
 P65;12;Segunda;Carrossel;Direito à Saúde;Plano “empresarial” só com a família? Pode ser um falso coletivo.;P65_01.png | P65_02.png | P65_03.png | P65_04.png | P65_05.png | P65_06.png;disponível;
 P66;12;Terça;Post único;Frases do Direito;Constituição: intimidade, honra e imagem (art. 5º, X);P66_01.png;disponível;
+P67;12;Quarta;Carrossel;Sucessões;Milhas aéreas entram na herança? O STJ disse que sim.;P67_01.png | P67_02.png | P67_03.png | P67_04.png | P67_05.png | P67_06.png;disponível;
+S13;12;Quinta (story);Story;Quiz;Verdadeiro ou falso: quando o titular morre, as milhas aéreas dele são canceladas e a família perde tudo.;S13_01.png | S13_02.png;disponível;
+P68;12;Sexta;Carrossel;Direito Digital;A plataforma apagou seu perfil sem explicar? Ela precisa provar o motivo.;P68_01.png | P68_02.png | P68_03.png | P68_04.png | P68_05.png | P68_06.png;disponível;
+P69;12;Sábado;Post único;Direito Previdenciário;Contribuiu mais de 120 meses ao INSS? Sua proteção depois do desemprego pode ser maior.;P69_01.png;disponível;
+P70;13;Segunda;Post único;Direito Bancário;Empréstimo feito por quem não sabe ler precisa de formalidades. Sem elas, pode ser anulado.;P70_01.png;disponível;
+P71;13;Terça;Carrossel;Direito Imobiliário;Mora há anos na casa da família? Isso, sozinho, não dá direito à usucapião.;P71_01.png | P71_02.png | P71_03.png | P71_04.png | P71_05.png | P71_06.png;disponível;
+P72;13;Quarta;Post único;Violência Doméstica;Violência contra a mulher: o prazo para representar agora é de 12 meses.;P72_01.png;disponível;
+P73;13;Quinta;Post único;Frases do Direito;Constituição: direito de herança (art. 5º, XXX);P73_01.png;disponível;

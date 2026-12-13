@@ -1269,3 +1269,137 @@ Sua intimidade, sua honra e sua imagem são protegidas pela Constituição.
 Conteúdo informativo. Cada caso exige análise individual.
 
 #constituicao #direitoaimagem #privacidade #frasesdodireito #direitodigital #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P67 · Semana 12 · Quarta — Milhas aéreas entram na herança? O STJ disse que sim.
+**Formato:** Carrossel · **Área:** Sucessões  
+**Imagens:** P67_01.png, P67_02.png, P67_03.png, P67_04.png, P67_05.png, P67_06.png
+
+**Legenda:**
+
+Quando alguém morre, o que acontece com as milhas que ele juntou?
+
+O STJ decidiu que as milhas com valor econômico fazem parte do patrimônio da pessoa e podem ir para os herdeiros. A cláusula que simplesmente cancelava tudo com a morte do titular foi considerada abusiva. Benefícios pessoais, como sala VIP e prioridade no embarque, podem acabar com o titular.
+
+➡️ Arraste e veja o que fazer.
+📌 Salve e compartilhe com quem está cuidando de um inventário.
+💬 Você sabia disso? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#milhas #heranca #inventario #sucessoes #direitodoconsumidor #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Seu pai morreu e deixou 200 mil milhas. Elas somem?” · MEIO: STJ: milhas com valor econômico entram na herança + cláusula de cancelamento é abusiva + sala VIP e prioridade não passam · FINAL: “Inclui as milhas no inventário e salva esse vídeo.”
+
+## S13 · Semana 12 · Quinta (story) — Verdadeiro ou falso: quando o titular morre, as milhas aéreas dele são canceladas e a família perde tudo.
+**Formato:** Story · **Área:** Quiz  
+**Imagens:** S13_01.png, S13_02.png
+
+**Legenda:**
+
+(Story) Use a figurinha de QUIZ. No story seguinte, revele a resposta e direcione para o post P67.
+
+## P68 · Semana 12 · Sexta — A plataforma apagou seu perfil sem explicar? Ela precisa provar o motivo.
+**Formato:** Carrossel · **Área:** Direito Digital  
+**Imagens:** P68_01.png, P68_02.png, P68_03.png, P68_04.png, P68_05.png, P68_06.png
+
+**Legenda:**
+
+Seu perfil ou canal sumiu de uma hora para outra, sem explicação?
+
+O STJ decidiu que a plataforma não pode excluir uma conta sem dizer o motivo, sem avisar e sem dar chance de defesa. E mais: é a plataforma que precisa provar a violação das regras. Isso vale muito para quem trabalha e vende pelas redes.
+
+➡️ Arraste e veja como se proteger.
+🔁 Compartilhe com quem vive das redes sociais.
+💬 Já perdeu uma conta assim? Conte nos comentários.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#redessociais #contabloqueada #instagram #youtube #direitodigital #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Apagaram seu perfil sem explicar nada? Isso pode ser ilegal.” · MEIO: STJ: exclusão sem motivo, aviso e defesa é ato ilícito + a plataforma tem de provar a violação + guarde prints e protocolos · FINAL: “Salva e manda pra quem vende pelo Instagram.”
+
+## P69 · Semana 12 · Sábado — Contribuiu mais de 120 meses ao INSS? Sua proteção depois do desemprego pode ser maior.
+**Formato:** Post único · **Área:** Direito Previdenciário  
+**Imagens:** P69_01.png
+
+**Legenda:**
+
+Ficou sem emprego e parou de contribuir? Você pode continuar protegido pelo INSS por mais tempo do que imagina.
+
+O chamado período de graça é o tempo em que a pessoa mantém a qualidade de segurado mesmo sem pagar. Quem já tem mais de 120 contribuições tem esse prazo estendido, e o STJ decidiu que essa vantagem não se perde depois: ela acompanha o segurado nas próximas vezes em que ficar sem contribuir. Somada à prorrogação para quem está desempregado, a proteção pode chegar a 36 meses.
+
+📌 Salve e confira seu CNIS no Meu INSS.
+🔁 Compartilhe com quem está desempregado.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#inss #periododegraca #desempregado #previdenciario #stj #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P70 · Semana 13 · Segunda — Empréstimo feito por quem não sabe ler precisa de formalidades. Sem elas, pode ser anulado.
+**Formato:** Post único · **Área:** Direito Bancário  
+**Imagens:** P70_01.png
+
+**Legenda:**
+
+Seu pai, sua mãe ou seus avós não sabem ler e apareceu um empréstimo no benefício?
+
+O STJ tem decidido que o contrato com pessoa analfabeta precisa seguir formalidades: assinatura a rogo e duas testemunhas. Usar só cartão e senha não é suficiente. Sem isso, o empréstimo pode ser anulado e os valores descontados podem ter de ser devolvidos.
+
+📌 Salve e confira o extrato do benefício no Meu INSS.
+🔁 Compartilhe com quem cuida de idosos na família.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#emprestimoconsignado #analfabeto #inss #direitobancario #idosos #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P71 · Semana 13 · Terça — Mora há anos na casa da família? Isso, sozinho, não dá direito à usucapião.
+**Formato:** Carrossel · **Área:** Direito Imobiliário  
+**Imagens:** P71_01.png, P71_02.png, P71_03.png, P71_04.png, P71_05.png, P71_06.png
+
+**Legenda:**
+
+Você mora há muitos anos na casa que era dos seus pais? Isso não faz de você o único dono.
+
+O STJ decidiu que morar por longo tempo no imóvel da família não basta para a usucapião. É preciso provar que a posse era de dono, e não um favor ou uma tolerância dos parentes. Na maioria dos casos, o caminho é o inventário e a partilha, ou um acordo entre os herdeiros.
+
+➡️ Arraste e entenda.
+📌 Salve e mande para os seus irmãos.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#usucapiao #heranca #inventario #imoveis #direitoimobiliario #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Mora há 20 anos na casa dos seus pais? Ela ainda não é só sua.” · MEIO: STJ: tempo de ocupação não basta + precisa de posse de dono, não tolerância + inventário e acordo entre irmãos · FINAL: “Manda esse vídeo no grupo da família.”
+
+## P72 · Semana 13 · Quarta — Violência contra a mulher: o prazo para representar agora é de 12 meses.
+**Formato:** Post único · **Área:** Violência Doméstica  
+**Imagens:** P72_01.png
+
+**Legenda:**
+
+Romper o ciclo da violência leva tempo. A lei reconheceu isso.
+
+Desde junho de 2026, a mulher vítima de violência doméstica tem 12 meses, e não mais 6, para decidir se apresenta a queixa ou a representação contra o agressor nos crimes que dependem dela. Nos casos de lesão corporal, a investigação não depende da vontade da vítima.
+
+📞 Em perigo, ligue 190. Para orientação e denúncia, ligue 180.
+🔁 Compartilhe: essa informação pode ajudar alguém perto de você.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#mariadapenha #violenciadomestica #ligue180 #direitosdamulher #leinova #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P73 · Semana 13 · Quinta — Constituição: direito de herança (art. 5º, XXX)
+**Formato:** Post único · **Área:** Frases do Direito  
+**Imagens:** P73_01.png
+
+**Legenda:**
+
+A herança é um direito fundamental, garantido pela Constituição.
+
+É por isso que bens, dinheiro e até direitos com valor econômico, como as milhas aéreas, segundo o STJ, passam para os herdeiros. Para que isso aconteça com segurança, o caminho é o inventário.
+
+💬 Sua família já fez o inventário? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#constituicao #heranca #inventario #frasesdodireito #sucessoes #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
