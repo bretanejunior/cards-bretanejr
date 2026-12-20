@@ -1403,3 +1403,138 @@ A herança é um direito fundamental, garantido pela Constituição.
 Conteúdo informativo. Cada caso exige análise individual.
 
 #constituicao #heranca #inventario #frasesdodireito #sucessoes #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+
+# Lote 8 — Atualizações de dez/2026 (salário-paternidade, limite noturno do BC, afastamento protetivo, órfãos do feminicídio, publicidade infantil, arrolamento sumário, CF art. 226, § 8º)
+
+## P74 · Semana 14 · Segunda — Vai ser pai em 2027? A licença-paternidade dobra e vira benefício previdenciário.
+**Formato:** Carrossel · **Área:** Direito Previdenciário  
+**Imagens:** P74_01.png, P74_02.png, P74_03.png, P74_04.png, P74_05.png, P74_06.png
+
+**Legenda:**
+
+Vai ser pai no ano que vem? Então essa notícia é para você.
+
+A partir de 1º de janeiro de 2027, a licença-paternidade passa de 5 para 10 dias, sobe para 15 em 2028 e pode chegar a 20 em 2029. E o pai passa a ter um benefício próprio, o salário-paternidade, pago pela empresa com reembolso da Previdência ou direto pelo INSS, conforme o tipo de segurado. A lei também protege o emprego até um mês depois da licença.
+
+➡️ Arraste e veja os detalhes.
+📌 Salve e mande para o futuro papai.
+💬 Dúvidas? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#licencapaternidade #salariopaternidade #inss #paternidade #leinova #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Vai ser pai em 2027? Sua licença vai dobrar.” · MEIO: 5 → 10 dias em 2027, 15 em 2028, até 20 em 2029 + salário-paternidade pago pela empresa ou pelo INSS + estabilidade até 1 mês depois · FINAL: “Marca o futuro papai nos comentários.”
+
+## P75 · Semana 14 · Terça — Dinheiro recebido à noite ou no fim de semana terá limite de uso.
+**Formato:** Post único · **Área:** Direito Bancário  
+**Imagens:** P75_01.png
+
+**Legenda:**
+
+O Banco Central criou uma trava para dificultar a fuga do dinheiro de golpes.
+
+A partir de março de 2027, o dinheiro que você receber à noite, no fim de semana ou no feriado só poderá ser usado até R$ 7 mil antes do próximo dia útil. O restante fica liberado às 6h do primeiro dia útil seguinte. A ideia é impedir que golpistas espalhem rapidamente o dinheiro por várias contas. Quem precisa movimentar mais pode pedir um limite maior ao banco.
+
+📌 Salve e avise quem vende ou recebe à noite.
+💬 Essa regra vai afetar você? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#bancocentral #pix #golpe #direitobancario #seguranca #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P76 · Semana 14 · Quarta — Afastada do trabalho por violência doméstica? O INSS paga até 6 meses.
+**Formato:** Carrossel · **Área:** Violência Doméstica  
+**Imagens:** P76_01.png, P76_02.png, P76_03.png, P76_04.png, P76_05.png, P76_06.png
+
+**Legenda:**
+
+Ninguém deveria escolher entre a própria segurança e o sustento.
+
+Quando a Justiça determina o afastamento da mulher do trabalho por violência doméstica, ela tem o emprego mantido por até seis meses. E, desde outubro de 2026, o INSS paga um benefício nesse período, sem carência e sem perícia: basta a decisão judicial e a qualidade de segurada. Para quem tem carteira assinada, a empresa paga os primeiros 15 dias.
+
+➡️ Arraste e veja como pedir.
+🔁 Compartilhe: pode ajudar alguém perto de você.
+📞 Em perigo, ligue 190. Para orientação, ligue 180.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#mariadapenha #violenciadomestica #inss #direitosdamulher #ligue180 #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Foi afastada do trabalho por medida protetiva? O INSS paga.” · MEIO: até 6 meses + sem carência e sem perícia + empresa paga 15 dias e o INSS o resto + pedido no Meu INSS com a decisão do juiz · FINAL: “Compartilha. Essa informação pode salvar alguém.”
+
+## S14 · Semana 14 · Quinta (story) — Verdadeiro ou falso: a partir de 2027, a licença-paternidade passa de 5 para 10 dias.
+**Formato:** Story · **Área:** Quiz  
+**Imagens:** S14_01.png, S14_02.png
+
+**Legenda:**
+
+(Story) Use a figurinha de QUIZ. No story seguinte, revele a resposta e direcione para o post P74.
+
+## P77 · Semana 14 · Quinta — Filhos de vítimas de feminicídio têm direito a pensão do INSS.
+**Formato:** Post único · **Área:** Direito Previdenciário  
+**Imagens:** P77_01.png
+
+**Legenda:**
+
+Quem perdeu a mãe para o feminicídio tem direito a uma pensão especial.
+
+Os filhos e dependentes menores de 18 anos recebem um salário mínimo por mês, dividido entre eles, se a renda da família for de até 1/4 do salário mínimo por pessoa. Não precisa de condenação definitiva: documentos como o inquérito ou a denúncia servem de prova. Quem participou do crime não pode ser o representante da criança.
+
+🔁 Compartilhe: muitas famílias não sabem desse direito.
+📌 Salve.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#feminicidio #pensaoespecial #inss #orfaosdofeminicidio #direitosdacrianca #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P78 · Semana 14 · Sexta — Propaganda de alimento feita para crianças? O STJ disse que é abusiva.
+**Formato:** Post único · **Área:** Direito do Consumidor  
+**Imagens:** P78_01.png
+
+**Legenda:**
+
+Brinquedo de brinde, personagem de desenho e “colecione todos”: a propaganda é para os pais ou para as crianças?
+
+O STJ manteve a multa aplicada pelo Procon a uma empresa de alimentos por publicidade voltada ao público infantil. Para o tribunal, a criança ainda não tem maturidade para avaliar a propaganda, e explorar isso é prática abusiva proibida pelo Código de Defesa do Consumidor.
+
+📌 Salve.
+💬 Você já se sentiu pressionado pelo pedido dos filhos por causa de uma propaganda? Conte.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#direitodoconsumidor #publicidadeinfantil #procon #criancas #stj #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P79 · Semana 14 · Sábado — Inventário simplificado: dívida de tributo parcelada não trava a partilha.
+**Formato:** Post único · **Área:** Sucessões  
+**Imagens:** P79_01.png
+
+**Legenda:**
+
+Seu pai deixou um IPTU atrasado e a família acha que o inventário vai ficar parado?
+
+O STJ decidiu que, no inventário simplificado (arrolamento sumário), basta a certidão positiva com efeito de negativa, aquela emitida quando a dívida está parcelada ou com a cobrança suspensa, para o juiz homologar a partilha. Mas atenção: a dívida não some. Se não for paga, os herdeiros respondem por ela até o valor que herdaram.
+
+📌 Salve e mande para quem está cuidando de um inventário.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#inventario #heranca #sucessoes #partilha #stj #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P80 · Semana 15 · Segunda — Constituição: proteção contra a violência na família (art. 226, § 8º)
+**Formato:** Post único · **Área:** Frases do Direito  
+**Imagens:** P80_01.png
+
+**Legenda:**
+
+A Constituição manda o Estado criar mecanismos para coibir a violência dentro da família.
+
+É dessa ordem que nascem a Lei Maria da Penha, as medidas protetivas e, desde 2026, o benefício do INSS para a mulher afastada do trabalho por violência doméstica.
+
+📞 Em perigo, ligue 190. Para orientação, ligue 180.
+💬 Você conhecia esse artigo? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#constituicao #mariadapenha #familia #frasesdodireito #violenciadomestica #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
