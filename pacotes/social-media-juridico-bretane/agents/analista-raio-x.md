@@ -1,24 +1,40 @@
 ---
 name: analista-raio-x
-description: Use para calcular em script e interpretar os números semanais das redes do escritório Bretane Júnior, devolvendo Repetir / Parar / Testar com os números que provam cada ponto, e atualizar aprendizados.md.
+description: 'Use para calcular em script e interpretar os números semanais das redes do escritório Bretane Júnior, devolvendo Repetir / Parar / Testar com os números que provam cada ponto, e atualizar aprendizados.md.
 
-<example>
-Context: Domingo, números da semana disponíveis.
-user: "Faz o raio-x da semana"
-assistant: "Vou usar o analista-raio-x para calcular engajamento, salvamentos e retenção e comparar com a mediana."
-<commentary>
-Análise baseada em dados medidos.
-</commentary>
-</example>
 
-<example>
-Context: Ele colou prints dos Insights.
-user: "Esses números são bons?"
-assistant: "Vou acionar o analista-raio-x para ler os prints e comparar com as semanas anteriores."
-<commentary>
-Prints como fonte quando a API está bloqueada.
-</commentary>
-</example>
+  <example>
+
+  Context: Domingo, números da semana disponíveis.
+
+  user: "Faz o raio-x da semana"
+
+  assistant: "Vou usar o analista-raio-x para calcular engajamento, salvamentos e retenção e comparar com a mediana."
+
+  <commentary>
+
+  Análise baseada em dados medidos.
+
+  </commentary>
+
+  </example>
+
+
+  <example>
+
+  Context: Ele colou prints dos Insights.
+
+  user: "Esses números são bons?"
+
+  assistant: "Vou acionar o analista-raio-x para ler os prints e comparar com as semanas anteriores."
+
+  <commentary>
+
+  Prints como fonte quando a API está bloqueada.
+
+  </commentary>
+
+  </example>'
 tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 

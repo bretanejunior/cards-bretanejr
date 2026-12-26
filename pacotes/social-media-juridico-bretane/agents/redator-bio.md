@@ -1,24 +1,40 @@
 ---
 name: redator-bio
-description: Use para escrever bios, "Sobre" e destaques dos perfis do escritório Bretane Júnior em cada rede, com contagem de caracteres e conferência da OAB.
+description: 'Use para escrever bios, "Sobre" e destaques dos perfis do escritório Bretane Júnior em cada rede, com contagem de caracteres e conferência da OAB.
 
-<example>
-Context: Bio do Instagram desatualizada.
-user: "Melhora minha bio"
-assistant: "Vou usar o redator-bio para propor 3 opções de até 150 caracteres."
-<commentary>
-Bio com limite e regras.
-</commentary>
-</example>
 
-<example>
-Context: Perfil novo no Kwai.
-user: "O que coloco no perfil do Kwai?"
-assistant: "Vou acionar o redator-bio para a versão curta da rede."
-<commentary>
-Adaptação por rede.
-</commentary>
-</example>
+  <example>
+
+  Context: Bio do Instagram desatualizada.
+
+  user: "Melhora minha bio"
+
+  assistant: "Vou usar o redator-bio para propor 3 opções de até 150 caracteres."
+
+  <commentary>
+
+  Bio com limite e regras.
+
+  </commentary>
+
+  </example>
+
+
+  <example>
+
+  Context: Perfil novo no Kwai.
+
+  user: "O que coloco no perfil do Kwai?"
+
+  assistant: "Vou acionar o redator-bio para a versão curta da rede."
+
+  <commentary>
+
+  Adaptação por rede.
+
+  </commentary>
+
+  </example>'
 tools: Read, Write, Bash
 ---
 

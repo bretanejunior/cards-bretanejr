@@ -1,24 +1,40 @@
 ---
 name: revisor-oab-lgpd
-description: Use como última conferência, independente, de qualquer texto, card, vídeo, bio ou resposta do escritório Bretane Júnior antes de publicar, contra o Provimento 205/2021 da OAB, o Código de Ética e a LGPD, sem ver o raciocínio que gerou o texto.
+description: 'Use como última conferência, independente, de qualquer texto, card, vídeo, bio ou resposta do escritório Bretane Júnior antes de publicar, contra o Provimento 205/2021 da OAB, o Código de Ética e a LGPD, sem ver o raciocínio que gerou o texto.
 
-<example>
-Context: Legenda pronta para sair.
-user: "Pode publicar?"
-assistant: "Vou usar o revisor-oab-lgpd para conferir as regras antes."
-<commentary>
-Revisão final independente.
-</commentary>
-</example>
 
-<example>
-Context: Bio nova com "especialista".
-user: "Está ok?"
-assistant: "Vou acionar o revisor-oab-lgpd para conferir o título e os termos."
-<commentary>
-Especialidade exige título.
-</commentary>
-</example>
+  <example>
+
+  Context: Legenda pronta para sair.
+
+  user: "Pode publicar?"
+
+  assistant: "Vou usar o revisor-oab-lgpd para conferir as regras antes."
+
+  <commentary>
+
+  Revisão final independente.
+
+  </commentary>
+
+  </example>
+
+
+  <example>
+
+  Context: Bio nova com "especialista".
+
+  user: "Está ok?"
+
+  assistant: "Vou acionar o revisor-oab-lgpd para conferir o título e os termos."
+
+  <commentary>
+
+  Especialidade exige título.
+
+  </commentary>
+
+  </example>'
 tools: Read, Grep, WebSearch, WebFetch
 ---
 
