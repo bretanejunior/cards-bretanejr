@@ -9,6 +9,7 @@ Completa o social media do escritório Bretane Júnior (OAB/SE 10.203) com o que
 | `semana-pronta` | Mostra a semana inteira (cards, stories, dica de terça, vídeo de quinta) com formato e horário |
 | `bio-e-destaques` | Bios de cada rede, "Sobre" do Facebook e destaques do Instagram |
 | `direct-e-comentarios` | Respostas a DMs e comentários sem captação, com sigilo, e banco de respostas |
+| `video-dica-animada` | Dica rápida em vídeo animado, trilha original e narração dele sincronizada |
 
 | Agente | Papel |
 | --- | --- |
@@ -17,6 +18,7 @@ Completa o social media do escritório Bretane Júnior (OAB/SE 10.203) com o que
 | `redator-bio` | Escreve bios e destaques com contagem de caracteres |
 | `atendente-direct` | Classifica e responde mensagens e comentários |
 | `revisor-oab-lgpd` | Conferência final independente antes de publicar |
+| `editor-video-dica` | Gera e confere as dicas animadas e edita os vídeos gravados |
 
 `modelos/`: `perfil-de-voz.md`, `aprendizados.md`, `respostas-prontas.md` (arquivos vivos, atualizados pelas skills).
 
