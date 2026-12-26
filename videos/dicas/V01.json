@@ -4,10 +4,27 @@
   "gancho": "O presente de Natal não serviu. A loja é obrigada a trocar?",
   "subgancho": "Depende de onde e como você comprou.",
   "cenas": [
-    {"titulo": "Loja física, sem defeito", "texto": "A troca por tamanho, cor ou gosto não é obrigatória por lei. Vale o que a loja prometeu: etiqueta, cartaz ou nota."},
-    {"titulo": "Com defeito", "texto": "Aí é obrigação. A reclamação deve ser feita em até 30 dias (não duráveis) ou 90 dias (duráveis)."},
-    {"titulo": "Comprou pela internet?", "texto": "Você tem 7 dias, a partir do recebimento, para desistir da compra, mesmo sem defeito."}
+    {
+      "titulo": "Loja física, sem defeito",
+      "texto": "A troca por tamanho, cor ou gosto não é obrigatória por lei. Vale o que a loja prometeu: etiqueta, cartaz ou nota."
+    },
+    {
+      "titulo": "Com defeito",
+      "texto": "Aí é obrigação. A reclamação deve ser feita em até 30 dias (não duráveis) ou 90 dias (duráveis)."
+    },
+    {
+      "titulo": "Comprou pela internet?",
+      "texto": "Você tem 7 dias, a partir do recebimento, para desistir da compra, mesmo sem defeito."
+    }
   ],
   "base_legal": "CDC, arts. 18, 26 e 49",
-  "cta": "Siga <em>@bretanejr</em> para mais dicas como esta."
+  "cta": "Siga <em>@bretanejr</em> para mais dicas como esta.",
+  "narracao": "V01_narracao.m4a",
+  "tempos": [
+    0,
+    6.5,
+    17.2,
+    26.0,
+    33.0
+  ]
 }
