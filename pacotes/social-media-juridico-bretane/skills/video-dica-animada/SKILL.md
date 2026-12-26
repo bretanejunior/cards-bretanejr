@@ -1,6 +1,6 @@
 ---
 name: video-dica-animada
-description: Use para criar a "dica rápida" em vídeo vertical (Reels, TikTok, Shorts, Kwai) do escritório Bretane Júnior, sem rosto, com animações de texto na identidade do escritório, trilha original (tema "tribunal de seriado", animada ou calma) e, se houver, a narração gravada por ele sincronizada às cenas. Aciona com dica animada, vídeo de dica, reels animado, vídeo sem rosto, colocar minha voz no vídeo, trilha de fundo, música do vídeo.
+description: Use para criar a "dica rápida" em vídeo vertical (Reels, TikTok, Shorts, Kwai) do escritório Bretane Júnior, sem rosto, com animações de texto na identidade do escritório, trilha original (padrão "seriado": abertura de seriado jurídico; também "tribunal", "animada", "calma" ou "nenhuma") e, se houver, a narração gravada por ele sincronizada às cenas. Aciona com dica animada, vídeo de dica, reels animado, vídeo sem rosto, colocar minha voz no vídeo, trilha de fundo, música do vídeo.
 ---
 
 # Dica rápida animada

@@ -9,7 +9,8 @@ Campos extras opcionais no JSON (além dos de video_dica.py):
   "tempos": [0, 4.2, 11.0, 18.5, 26.0]  início de cada cena na narração (s); sem isso,
             as cenas são distribuídas pela duração da narração conforme o tamanho do texto.
   "musica": "trilha.wav"           trilha própria; sem isso, gera uma trilha original (trilha.py).
-  "estilo_musica": "tribunal" (padrão: tema próprio, groove de palmas/pisadas, baixo blues e guitarra, 108 BPM),
+  "estilo_musica": "seriado" (padrão: tema próprio de abertura de seriado jurídico, rock-blues com palmas, pisadas e guitarra suja, 122 BPM),
+            "tribunal" (groove blues com swing, 108 BPM),
             "animada" (pop/house leve, 120 BPM), "calma" (lo-fi, 88 BPM) ou "nenhuma" (só a voz).
 """
 import asyncio, json, os, re, subprocess, sys, tempfile
@@ -102,8 +103,8 @@ def main(js):
         import shutil; shutil.copy(os.path.join(clips[0], "00045.jpg"), base + "_capa.jpg")
         musica = os.path.join(pasta, d["musica"]) if d.get("musica") else os.path.join(t, "trilha.wav")
         if not d.get("musica"):
-            est = d.get("estilo_musica", "tribunal")
-            ger, bpm = {"tribunal": (trilha.gerar_tribunal, 108), "animada": (trilha.gerar_animada, 120)}.get(est, (trilha.gerar, 88))
+            est = d.get("estilo_musica", "seriado")
+            ger, bpm = trilha.ESTILOS.get(est, (trilha.gerar, 88))
             st = ger(total + 1, bpm, sum(map(ord, d["id"])))
             if est == "nenhuma": st = st * 0  # só a voz, sem fundo musical
             trilha.salvar(st, musica)

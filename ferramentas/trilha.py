@@ -218,9 +218,71 @@ def gerar_tribunal(seg=40, bpm=108, semente=7):
     return st / np.max(np.abs(st)) * 0.85
 
 
+def pandeirola(rng, vel=0.06):
+    n = int(0.09 * SR); t = np.arange(n) / SR
+    x = rng.standard_normal(n)
+    x = x - np.convolve(x, np.ones(3) / 3, "same")  # brilho (agudos)
+    return vel * x * np.exp(-t * 40)
+
+
+def gerar_seriado(seg=40, bpm=122, semente=7):
+    """Tema original no estilo "abertura de seriado jurídico": rock-blues de garagem com
+    pisadas e palmas fortes, pandeirola, baixo dobrando a guitarra, riff de guitarra suja
+    (Mi menor pentatônica, frase PRÓPRIA), paradas secas a cada 4 compassos e virada.
+    Não cita nem imita a melodia de nenhuma música existente."""
+    rng = np.random.default_rng(semente)
+    beat = 60 / bpm; bar = 4 * beat
+    total = int((seg + 2) * SR); L = np.zeros(total); R = np.zeros(total)
+    def put(buf, x, start):
+        i = int(start * SR); j = min(total, i + len(x))
+        if j > i: buf[i:j] += x[: j - i]
+    def both(x, st, pan=0.5):
+        put(L, x * (1 - pan) * 2, st); put(R, x * pan * 2, st)
+    E2 = 40  # Mi grave (MIDI)
+    # riff original em colcheias retas (semitons acima de Mi; None = pausa)
+    riff_a = [0, 0, 3, None, 5, 3, 0, None]
+    riff_b = [0, 0, 3, None, 7, 5, 10, 7]
+    riff_c = [5, 5, 8, None, 10, 8, 5, None]   # sobe para Lá
+    riff_d = [7, None, 7, 5, 3, None, 2, None]  # desce para resolver
+    forma = [riff_a, riff_b, riff_a, riff_d, riff_c, riff_c, riff_a, riff_d]
+    t, k = 0.0, 0
+    while t < seg + 1:
+        riff = forma[k % len(forma)]; intro = k < 1; parada = (k % 4 == 3)
+        # bateria: pisada no 1 e 3, palmas grandes no 2 e 4, pandeirola nas colcheias
+        for b in range(4):
+            if not intro and not (parada and b == 3):
+                if b in (0, 2): both(pisada(rng, 0.6), t + b * beat)
+                if b in (1, 3): both(palmas_grandes(rng, 0.4), t + b * beat)
+            for q in (0, 0.5):
+                if not (parada and b == 3):
+                    both(pandeirola(rng, 0.05 if q else 0.035), t + (b + q) * beat, 0.7)
+        # riff (guitarra suja + baixo dobrando uma oitava abaixo)
+        for i, n in enumerate(riff):
+            if n is None or (parada and i >= 6): continue
+            st = t + i * beat / 2
+            both(guitarra(nota(E2 + 12 + n), beat * 0.42, 0.13 if not intro else 0.10, 5.0), st, 0.35)
+            if not intro: both(baixo(nota(E2 + n - 12 + 12), beat * 0.45, 0.38), st)
+        # acorde de resposta (power chord aberto) no tempo 4 dos compassos pares
+        if not intro and k % 2 == 1 and not parada:
+            both(guitarra(nota(E2 + 12), beat * 0.9, 0.11, 6.0), t + 3 * beat, 0.7)
+        # parada seca: último tempo vazio com um "hit" de palmas e virada de pisadas
+        if parada:
+            both(palmas_grandes(rng, 0.5), t + 3.5 * beat)
+            for v in (3, 3.25, 3.5, 3.75):
+                both(pisada(rng, 0.35), t + v * beat)
+        t += bar; k += 1
+    st = np.stack([L, R], 1)[: int(seg * SR)]
+    st = np.tanh(st / np.max(np.abs(st)) * 1.7)
+    fade = int(1.5 * SR); st[-fade:] *= np.linspace(1, 0, fade)[:, None]
+    return st / np.max(np.abs(st)) * 0.85
+
+
+ESTILOS = {"seriado": (gerar_seriado, 122), "tribunal": (gerar_tribunal, 108), "animada": (gerar_animada, 120)}
+
+
 if __name__ == "__main__":
     a = sys.argv
-    estilo = a[5] if len(a) > 5 else "tribunal"
-    f, bpm = {"tribunal": (gerar_tribunal, 108), "animada": (gerar_animada, 120)}.get(estilo, (gerar, 88))
+    estilo = a[5] if len(a) > 5 else "seriado"
+    f, bpm = ESTILOS.get(estilo, (gerar, 88))
     salvar(f(float(a[2]) if len(a) > 2 else 40, float(a[3]) if len(a) > 3 else bpm,
              int(a[4]) if len(a) > 4 else 7), a[1])
