@@ -81,6 +81,69 @@ def salvar(st, caminho):
         w.writeframes((st * 32767).astype("<i2").tobytes())
 
 
+def pluck(f, dur, vel=0.2):
+    n = int(dur * SR); t = np.arange(n) / SR
+    saw = 2 * ((f * t) % 1) - 1
+    sq = np.sign(np.sin(2 * np.pi * f * 2 * t)) * 0.3
+    return vel * (0.6 * saw + sq + 0.5 * np.sin(2 * np.pi * f * t)) * env(n, 0.003, 0.12)
+
+
+def baixo(f, dur, vel=0.35):
+    n = int(dur * SR); t = np.arange(n) / SR
+    s = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2 * f * t)
+    return vel * s * env(n, 0.005, 0.22)
+
+
+def clap(rng, vel=0.22):
+    n = int(0.18 * SR); t = np.arange(n) / SR
+    x = rng.standard_normal(n)
+    x = np.convolve(x, np.ones(6) / 6, "same")  # um pouco mais grave que o chimbal
+    e = np.exp(-t * 22) + 0.6 * np.exp(-np.maximum(0, t - 0.012) * 30) * (t > 0.012)
+    return vel * x * e
+
+
+def gerar_animada(seg=40, bpm=120, semente=7):
+    """Pop/house leve e animado: bumbo 4x4, palmas no 2 e 4, chimbal no contratempo,
+    baixo pulsante, arpejo em semicolcheias e acordes maiores (C–G–Am–F)."""
+    rng = np.random.default_rng(semente)
+    beat = 60 / bpm; bar = 4 * beat
+    total = int((seg + 2) * SR); L = np.zeros(total); R = np.zeros(total)
+    prog = [[60, 64, 67], [55, 59, 62], [57, 60, 64], [53, 57, 60]]  # C G Am F
+    def put(buf, x, start):
+        i = int(start * SR); j = min(total, i + len(x))
+        if j > i: buf[i:j] += x[: j - i]
+    t, k = 0.0, 0
+    while t < seg + 1:
+        ac = prog[k % 4]; intro = k == 0
+        p = pad([nota(n) for n in ac], bar + 0.4, 0.06)
+        put(L, p, t); put(R, p, t)
+        seq = [ac[0], ac[1], ac[2], ac[1] + 12, ac[2] + 12, ac[1] + 12, ac[2], ac[1]]
+        for i in range(16):
+            n = seq[i % 8] + (12 if (k % 2 and i in (6, 14)) else 0)
+            x = pluck(nota(n), beat / 2, 0.07 + 0.02 * rng.random())
+            pan = 0.3 + 0.4 * (i % 2)
+            put(L, x * (1 - pan), t + i * beat / 4); put(R, x * pan, t + i * beat / 4)
+        if not intro:
+            for b in range(4):
+                kk = kick(0.55); put(L, kk, t + b * beat); put(R, kk, t + b * beat)
+                hh = hat(rng, 0.07); put(L, hh * 0.8, t + (b + .5) * beat); put(R, hh, t + (b + .5) * beat)
+                for q in (0.25, 0.75):
+                    h2 = hat(rng, 0.025); put(L, h2, t + (b + q) * beat); put(R, h2 * 0.8, t + (b + q) * beat)
+                if b in (1, 3):
+                    c = clap(rng); put(L, c, t + b * beat); put(R, c, t + b * beat)
+                for q in (0.5,):  # baixo no contratempo, estilo pulsante
+                    bb = baixo(nota(ac[0] - 24), beat / 2); put(L, bb, t + (b + q) * beat); put(R, bb, t + (b + q) * beat)
+        t += bar; k += 1
+    st = np.stack([L, R], 1)[: int(seg * SR)]
+    st = np.tanh(st / np.max(np.abs(st)) * 1.6)  # leve saturação para mais "punch"
+    fade = int(1.5 * SR); st[-fade:] *= np.linspace(1, 0, fade)[:, None]
+    st = st / np.max(np.abs(st)) * 0.85
+    return st
+
+
 if __name__ == "__main__":
     a = sys.argv
-    salvar(gerar(float(a[2]) if len(a) > 2 else 40, float(a[3]) if len(a) > 3 else 88, int(a[4]) if len(a) > 4 else 7), a[1])
+    estilo = a[5] if len(a) > 5 else "animada"
+    f = gerar_animada if estilo == "animada" else gerar
+    salvar(f(float(a[2]) if len(a) > 2 else 40, float(a[3]) if len(a) > 3 else (120 if estilo == "animada" else 88),
+             int(a[4]) if len(a) > 4 else 7), a[1])

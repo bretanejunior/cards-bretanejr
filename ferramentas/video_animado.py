@@ -9,6 +9,7 @@ Campos extras opcionais no JSON (além dos de video_dica.py):
   "tempos": [0, 4.2, 11.0, 18.5, 26.0]  início de cada cena na narração (s); sem isso,
             as cenas são distribuídas pela duração da narração conforme o tamanho do texto.
   "musica": "trilha.wav"           trilha própria; sem isso, gera uma trilha original (trilha.py).
+  "estilo_musica": "animada" (padrão, 120 BPM, pop/house leve) ou "calma" (lo-fi 88 BPM).
 """
 import asyncio, json, os, re, subprocess, sys, tempfile
 
@@ -100,7 +101,9 @@ def main(js):
         import shutil; shutil.copy(os.path.join(clips[0], "00045.jpg"), base + "_capa.jpg")
         musica = os.path.join(pasta, d["musica"]) if d.get("musica") else os.path.join(t, "trilha.wav")
         if not d.get("musica"):
-            trilha.salvar(trilha.gerar(total + 1, 88, sum(map(ord, d["id"]))), musica)
+            est = d.get("estilo_musica", "animada")
+            ger = trilha.gerar_animada if est == "animada" else trilha.gerar
+            trilha.salvar(ger(total + 1, 120 if est == "animada" else 88, sum(map(ord, d["id"]))), musica)
         ins, filt = [], []
         for i, c in enumerate(clips):
             ins += ["-framerate", str(FPS), "-i", os.path.join(c, "%05d.jpg")]
@@ -114,7 +117,7 @@ def main(js):
         if narr:
             ins += ["-i", narr]
             filt.append(f"[{k+1}:a]aformat=sample_rates=44100:channel_layouts=stereo,loudnorm=I=-16:TP=-1.5,asplit=2[voz][sc]")
-            filt.append(f"[{k}:a]volume=0.35[mus]")
+            filt.append(f"[{k}:a]volume=0.22[mus]")
             filt.append("[mus][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck]")
             filt.append(f"[voz][duck]amix=inputs=2:duration=first:normalize=0,atrim=0:{total:.2f},afade=t=out:st={total-1.2:.2f}:d=1.2[a]")
         else:
