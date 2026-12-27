@@ -5,9 +5,8 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 ## Formação
 - Graduação em Direito — Universidade Tiradentes (Unit), concluída no fim de 2015 (TCC 2015: tombamento em Japaratuba/SE)
 - Graduação em História — Universidade Federal de Sergipe (UFS), colação em fevereiro de 2022 (TCC 2020: escola pública e cultura popular em Japaratuba)
-- Especialização em Direitos Humanos e Segurança Pública — Faculdade Facuminas EAD, Montes Claros/MG [ano: 2022? confirmar no certificado]
-- Especialização em Direito Previdenciário — Faculdade Facuminas EAD, Montes Claros/MG [ano: 2022? confirmar no certificado]
-- Especialização em Direito Constitucional [existe separada? confirmar]
+- Especialização em Direitos Humanos e Segurança Pública — Faculdade Facuminas de Pós-Graduação [período e carga horária: confirmar no certificado; provavelmente 2022–2023]
+- Especialização em Direito Previdenciário (lato sensu, 720 h) — Faculdade Facuminas de Pós-Graduação, 07/2022 a 01/2023 (certificado de 06/02/2023; dispensado de TCC, Res. CNE/CES 1/2018)
 - Especialização em Direito e Gestão Municipal (lato sensu, 360 h) — Centro Universitário FG (UNIFG), Guanambi/BA, 04/2017 a 01/2019 (certificado de 23/05/2019). TCC: O instituto do tombamento e a efetividade do interesse público no Município de Japaratuba-SE
 - Técnico em Transações Imobiliárias — Interface Cursos, 2008
 - Em curso, todas na Unifatecie: Jornalismo (último período), Ciências da Religião e Pedagogia
