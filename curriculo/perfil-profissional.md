@@ -5,8 +5,8 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 ## Formação
 - Graduação em Direito — Universidade Tiradentes (Unit), concluída no fim de 2015 (TCC 2015: tombamento em Japaratuba/SE)
 - Graduação em História — Universidade Federal de Sergipe (UFS), colação em fevereiro de 2022 (TCC 2020: escola pública e cultura popular em Japaratuba)
-- Especialização em Direitos Humanos e Segurança Pública — 2019 [instituição: UNIFG? confirmar no certificado]
-- Especialização em Direito Previdenciário — 2019 [instituição: UNIFG? confirmar no certificado]
+- Especialização em Direitos Humanos e Segurança Pública — Faculdade Facuminas EAD, Montes Claros/MG [ano: 2022? confirmar no certificado]
+- Especialização em Direito Previdenciário — Faculdade Facuminas EAD, Montes Claros/MG [ano: 2022? confirmar no certificado]
 - Especialização em Direito Constitucional [existe separada? confirmar]
 - Especialização em Direito e Gestão Municipal (lato sensu, 360 h) — Centro Universitário FG (UNIFG), Guanambi/BA, 04/2017 a 01/2019 (certificado de 23/05/2019). TCC: O instituto do tombamento e a efetividade do interesse público no Município de Japaratuba-SE
 - Técnico em Transações Imobiliárias — Interface Cursos, 2008
@@ -31,4 +31,4 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 - Nada de superlativos ("o melhor", "referência"), nem promessa de resultado.
 
 ## Rascunho do resumo para o Lattes (revisar)
-Advogado (OAB/SE 10.203), graduado em Direito pela Universidade Tiradentes e em História pela Universidade Federal de Sergipe. Especialista em Direito e Gestão Municipal (UNIFG), em Direitos Humanos e Segurança Pública e em Direito Previdenciário. Graduando em Jornalismo, em Ciências da Religião e em Pedagogia pela Unifatecie. Técnico em Transações Imobiliárias. Assessor parlamentar jurídico na Câmara Municipal de Aracaju. Pesquisa a lavratura do termo circunstanciado de ocorrência pelas guardas e o papel do Município na segurança pública, tema apresentado no III CONFATECIE (2025). Possui ainda estudos sobre patrimônio histórico e cultura popular de Japaratuba/SE.
+Advogado (OAB/SE 10.203), graduado em Direito pela Universidade Tiradentes e em História pela Universidade Federal de Sergipe. Especialista em Direito e Gestão Municipal (UNIFG) e em Direitos Humanos e Segurança Pública e em Direito Previdenciário (Facuminas). Graduando em Jornalismo, em Ciências da Religião e em Pedagogia pela Unifatecie. Técnico em Transações Imobiliárias. Assessor parlamentar jurídico na Câmara Municipal de Aracaju. Pesquisa a lavratura do termo circunstanciado de ocorrência pelas guardas e o papel do Município na segurança pública, tema apresentado no III CONFATECIE (2025). Possui ainda estudos sobre patrimônio histórico e cultura popular de Japaratuba/SE.
