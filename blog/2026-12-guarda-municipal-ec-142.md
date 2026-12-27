@@ -20,7 +20,7 @@ Em 20 de fevereiro de 2025, no julgamento do Recurso Extraordinário 608.588 (Te
 ## O que a EC 142/2026 mudou?
 
 - **Polícias municipais na Constituição:** o art. 144 passou a listar as "polícias municipais" (inciso VII), e a segurança pública passou a ser exercida "em regime de cooperação federativa".
-- **Acreditação (§ 8º-A, I):** a polícia municipal depende de acreditação periódica pelo conselho estadual de segurança pública e defesa social, conforme padronização nacional prevista em lei federal. É periódica: não é um ato único, precisa ser renovada.
+- **Acreditação (§ 8º-A, I):** a polícia municipal depende de acreditação periódica pelo conselho estadual de segurança pública e defesa social, conforme padronização nacional prevista em lei federal. Hoje, a referência federal é o Estatuto Geral das Guardas Municipais (Lei nº 13.022/2014), que define o que uma guarda precisa ter (lei de criação, carreira, requisitos de ingresso, formação, corregedoria e ouvidoria) e que o próprio § 8º-A, II, b, manda cumprir integralmente. A acreditação é periódica: não é um ato único, precisa ser renovada.
 - **Requisitos do Município (§ 8º-A, II):** capacidade financeira com receita própria; cumprimento integral da legislação das guardas, onde houver; formação conforme parâmetros nacionais básicos; e pactuação prévia para integrar o policiamento ostensivo e comunitário.
 - **Sem sobreposição (§ 8º-A, III):** é vedada a coexistência, no mesmo Município, de órgãos municipais de segurança com atribuições sobrepostas.
 - **Controle externo (§ 8º-B):** guardas e polícias municipais ficam sujeitas ao controle externo do Ministério Público.
@@ -33,7 +33,7 @@ O TCO é o registro das infrações de menor potencial ofensivo encaminhado aos 
 
 ## O que isso muda para a sua cidade?
 
-Nada muda da noite para o dia. Cada Município precisará cumprir os requisitos do § 8º-A e obter a acreditação do conselho estadual, que seguirá a padronização nacional ainda a ser definida em lei federal. Para o cidadão, a tendência é um policiamento mais próximo e integrado — desde que haja planejamento, formação e controle.
+Nada muda da noite para o dia. Cada Município precisará cumprir os requisitos do § 8º-A, a começar pelo Estatuto Geral das Guardas Municipais (Lei nº 13.022/2014), e obter a acreditação do conselho estadual. Para o cidadão, a tendência é um policiamento mais próximo e integrado — desde que haja planejamento, formação e controle.
 
 ## Perguntas frequentes
 
