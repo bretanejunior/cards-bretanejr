@@ -3,13 +3,19 @@
 Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, ano ou situação).
 
 ## Formação
-- Graduação em Direito — Universidade Tiradentes (Unit), concluída no fim de 2015 (TCC 2015: tombamento em Japaratuba/SE)
-- Graduação em História — Universidade Federal de Sergipe (UFS), colação em fevereiro de 2022 (TCC 2020: escola pública e cultura popular em Japaratuba)
-- Especialização em Direitos Humanos e Segurança Pública — Faculdade Facuminas de Pós-Graduação [período e carga horária: confirmar no certificado; provavelmente 2022–2023]
+- Bacharelado em Direito — Universidade Tiradentes (Unit), Aracaju/SE; conclusão em 23/12/2015, colação de grau em 22/01/2016 (TCC 2015: tombamento em Japaratuba/SE)
+- Licenciatura em História (EaD, polo Japaratuba/SE) — Universidade Federal de Sergipe (UFS); ingresso 2014.2, colação de grau em fevereiro de 2022 (TCC 2020: escola pública e cultura popular em Japaratuba)
+- Especialização em Direitos Humanos e Segurança Pública — Faculdade Facuminas de Pós-Graduação, 2022–2023 (mesmo período da de Previdenciário, conforme declaração de pagamento; carga horária a confirmar)
 - Especialização em Direito Previdenciário (lato sensu, 720 h) — Faculdade Facuminas de Pós-Graduação, 07/2022 a 01/2023 (certificado de 06/02/2023; dispensado de TCC, Res. CNE/CES 1/2018)
 - Especialização em Direito e Gestão Municipal (lato sensu, 360 h) — Centro Universitário FG (UNIFG), Guanambi/BA, 04/2017 a 01/2019 (certificado de 23/05/2019). TCC: O instituto do tombamento e a efetividade do interesse público no Município de Japaratuba-SE
 - Técnico em Transações Imobiliárias — Interface Cursos, 2008
 - Em curso, todas na Unifatecie: Jornalismo (último período), Ciências da Religião e Pedagogia
+
+## Formação complementar (cursos livres de curta duração)
+- Educação Inclusiva (formação continuada em Educação), 60 h — WR Educacional, 29/12/2021 a 01/01/2022
+- Educação Especial (formação continuada em Educação), 60 h — WR Educacional, 29/12/2021 a 01/01/2022
+- Introdução à Educação, 60 h — Cursos Online SP, outubro/2020
+- Introdução à Gestão, Supervisão, Orientação e Inspeção Educacional, 60 h — Cursos Online SP, outubro/2020
 
 ## Atuação
 - Advogado, OAB/SE 10.203 — Bretane Júnior · Sociedade Individual de Advocacia, Aracaju/SE
