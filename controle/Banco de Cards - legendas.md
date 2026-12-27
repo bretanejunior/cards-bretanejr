@@ -1538,3 +1538,121 @@ A Constituição manda o Estado criar mecanismos para coibir a violência dentro
 Conteúdo informativo. Cada caso exige análise individual.
 
 #constituicao #mariadapenha #familia #frasesdodireito #violenciadomestica #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P81 · Semana 15 · Terça — Voo atrasado ou cancelado: as regras da ANAC mudaram.
+**Formato:** Carrossel · **Área:** Direito do Passageiro  
+**Imagens:** P81_01.png, P81_02.png, P81_03.png, P81_04.png, P81_05.png, P81_06.png
+
+**Legenda:**
+
+Vai viajar nas férias? As regras para voo atrasado mudaram.
+
+Desde 26 de outubro de 2026, a companhia aérea não é mais obrigada a oferecer internet ou ligação depois de 1 hora de atraso. Mas a alimentação a partir de 2 horas e a hospedagem a partir de 4 horas continuam garantidas, assim como a escolha entre reacomodação e reembolso. E, se a empresa não conseguir dar assistência no aeroporto, ela pode devolver o que você gastou em até 7 dias, desde que você tenha os comprovantes.
+
+➡️ Arraste e veja o que mudou.
+📌 Salve antes de embarcar.
+💬 Já passou horas esperando no aeroporto? Conte.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#vooatrasado #voocancelado #anac #direitodopassageiro #ferias #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “A regra do voo atrasado mudou. Você sabia?” · MEIO: acabou a comunicação com 1h + alimentação a partir de 2h continua + hospedagem e reembolso a partir de 4h continuam + reembolso de gastos em 7 dias com nota · FINAL: “Salva e manda para quem vai viajar.”
+
+## P82 · Semana 15 · Quarta — O plano coletivo foi cancelado no meio do tratamento?
+**Formato:** Carrossel · **Área:** Direito à Saúde  
+**Imagens:** P82_01.png, P82_02.png, P82_03.png, P82_04.png, P82_05.png, P82_06.png
+
+**Legenda:**
+
+Recebeu a carta dizendo que o plano coletivo vai acabar, mas você está no meio de um tratamento?
+
+O STJ já definiu que, mesmo quando o cancelamento do plano coletivo é permitido, a operadora deve manter o tratamento de quem está internado ou em tratamento essencial para a vida ou a saúde, até a alta. A condição é que a mensalidade continue sendo paga integralmente. Em novembro, o tribunal reafirmou essa regra.
+
+➡️ Arraste e veja as condições.
+🔁 Compartilhe com quem tem plano pela empresa.
+💬 Dúvidas? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#planodesaude #planocoletivo #ans #direitoasaude #stj #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “O plano acabou, mas o tratamento não pode parar.” · MEIO: tese do STJ (Tema 1.082) + vale para internado ou em tratamento essencial + até a alta + mensalidade em dia + reclamação na ANS · FINAL: “Manda para quem tem plano pela empresa.”
+
+## S15 · Semana 15 · Quarta (story) — Verdadeiro ou falso: com a nova regra da ANAC, a companhia aérea não precisa mais dar alimentação no atraso.
+**Formato:** Story · **Área:** Quiz  
+**Imagens:** S15_01.png, S15_02.png
+
+**Legenda:**
+
+(Story) Use a figurinha de QUIZ. No story seguinte, revele a resposta e direcione para o post P81.
+
+## P83 · Semana 15 · Quinta — Golpe com transferências fora do seu perfil? O banco deveria ter bloqueado.
+**Formato:** Post único · **Área:** Direito Bancário  
+**Imagens:** P83_01.png
+
+**Legenda:**
+
+Transferências seguidas, valores altos e fora do seu costume: o banco tem o dever de desconfiar.
+
+O STJ decidiu que o banco responde quando valida operações incompatíveis com o perfil do cliente e não detecta nem bloqueia o golpe. No caso, uma idosa enganada por uma falsa ligação do banco fez três transferências que fugiam totalmente do seu padrão. O fato de ela ter seguido as instruções do golpista não livrou o banco.
+
+📌 Salve e mande para seus pais e avós.
+💬 Já recebeu ligação da “central do banco”? Conte.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#golpe #falsacentral #direitobancario #idosos #stj #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P84 · Semana 15 · Sexta — Pensão alimentícia feita no cartório garante pensão por morte de servidor?
+**Formato:** Post único · **Área:** Servidor Público e Concursos  
+**Imagens:** P84_01.png
+
+**Legenda:**
+
+Divorciou no cartório e ficou combinada uma pensão? Isso pode fazer diferença no futuro.
+
+O STJ decidiu que a ex-esposa de um servidor público federal tem direito à pensão por morte porque recebia pensão alimentícia fixada na escritura do divórcio consensual, feita em cartório. Para a maioria dos ministros, não é preciso que os alimentos tenham sido fixados por um juiz. Atenção: a decisão vale para servidores federais; outros regimes têm regras próprias.
+
+📌 Salve.
+💬 Você sabia que o divórcio pode ser feito em cartório? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#pensaopormorte #servidorpublico #divorcio #cartorio #stj #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+## P85 · Semana 15 · Sábado — Vai pedir benefício ao INSS? Leve todos os documentos já no primeiro pedido.
+**Formato:** Carrossel · **Área:** Direito Previdenciário  
+**Imagens:** P85_01.png, P85_02.png, P85_03.png, P85_04.png, P85_05.png, P85_06.png
+
+**Legenda:**
+
+Pedido no INSS não é lugar para deixar documento para depois.
+
+Desde novembro, quem não cumpre uma exigência do INSS em 30 dias tem o pedido encerrado como desistência. E a Emenda Constitucional 143, publicada em dezembro, prevê que documento apresentado só na Justiça pode suspender o processo por até 60 dias para nova análise do INSS. Resultado: quem organiza tudo desde o primeiro pedido economiza tempo.
+
+➡️ Arraste e veja como se proteger.
+📌 Salve e mande para quem vai se aposentar.
+💬 Dúvidas? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#inss #meuinss #aposentadoria #bpc #previdencia #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
+
+**Roteiro de Reels:** GANCHO: “Deixou documento para depois no INSS? Pode perder o pedido.” · MEIO: exigência = 30 dias ou desistência + documento novo só na Justiça suspende o processo por até 60 dias + junte tudo no primeiro pedido · FINAL: “Salva e confere o seu Meu INSS hoje.”
+
+## P86 · Semana 16 · Segunda — Constituição: a saúde é direito de todos (art. 196)
+**Formato:** Post único · **Área:** Frases do Direito  
+**Imagens:** P86_01.png
+
+**Legenda:**
+
+Saúde é direito de todos e dever do Estado. Está no artigo 196 da Constituição.
+
+E, quando a saúde é prestada por um plano particular, o contrato também tem limites: a lei e o Código de Defesa do Consumidor protegem quem paga em dia e depende do tratamento.
+
+💬 Você conhecia esse artigo? Comente.
+
+Conteúdo informativo. Cada caso exige análise individual.
+
+#constituicao #saude #sus #frasesdodireito #direitoasaude #advogadoaracaju #advocaciasergipe #sergipe #aracaju #direito
