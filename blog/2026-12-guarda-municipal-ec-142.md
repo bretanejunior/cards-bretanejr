@@ -7,7 +7,7 @@ atualizado_em: "27/12/2026"
 
 # Guarda Municipal virou polícia? O que muda com a Emenda Constitucional 142/2026
 
-**Resposta direta:** não automaticamente. A Emenda Constitucional nº 142, de 3 de dezembro de 2026, passou a permitir que os Municípios **constituam polícias municipais**, de natureza civil e organizadas em carreira, desde que cumpram os requisitos do novo § 8º-A do art. 144 da Constituição. As guardas municipais continuam existindo; o quadro da polícia municipal poderá ser formado por concurso público e pela transformação dos cargos das guardas que já atendam a essas condições.
+**Resposta direta:** não automaticamente. A Emenda Constitucional nº 142, de 3 de dezembro de 2026, passou a permitir que os Municípios **constituam polícias municipais**, de natureza civil e organizadas em carreira, desde que passem pela acreditação periódica do conselho estadual de segurança pública e cumpram os demais requisitos do novo § 8º-A do art. 144 da Constituição. As guardas municipais continuam existindo; o quadro da polícia municipal poderá ser formado por concurso público e pela transformação dos cargos das guardas que já atendam a essas condições.
 
 ## O que dizia a Constituição de 1988?
 
@@ -20,7 +20,9 @@ Em 20 de fevereiro de 2025, no julgamento do Recurso Extraordinário 608.588 (Te
 ## O que a EC 142/2026 mudou?
 
 - **Polícias municipais na Constituição:** o art. 144 passou a listar as "polícias municipais" (inciso VII), e a segurança pública passou a ser exercida "em regime de cooperação federativa".
-- **Condições para criar (§ 8º-A):** acreditação periódica pelo conselho estadual de segurança pública e defesa social; capacidade financeira com receita própria; cumprimento da legislação das guardas, onde houver; formação conforme parâmetros nacionais; e pactuação prévia. É vedada a coexistência, no mesmo Município, de órgãos municipais de segurança com atribuições sobrepostas.
+- **Acreditação (§ 8º-A, I):** a polícia municipal depende de acreditação periódica pelo conselho estadual de segurança pública e defesa social, conforme padronização nacional prevista em lei federal. É periódica: não é um ato único, precisa ser renovada.
+- **Requisitos do Município (§ 8º-A, II):** capacidade financeira com receita própria; cumprimento integral da legislação das guardas, onde houver; formação conforme parâmetros nacionais básicos; e pactuação prévia para integrar o policiamento ostensivo e comunitário.
+- **Sem sobreposição (§ 8º-A, III):** é vedada a coexistência, no mesmo Município, de órgãos municipais de segurança com atribuições sobrepostas.
 - **Controle externo (§ 8º-B):** guardas e polícias municipais ficam sujeitas ao controle externo do Ministério Público.
 - **Registro de infrações menores (§ 15):** passa a ser competência comum, **na forma da lei**, de todos os órgãos de segurança pública o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante e da apuração pela polícia judiciária.
 - **Transição (art. 2º da EC):** o quadro das polícias municipais será preenchido exclusivamente por concurso público e pela transformação dos cargos das guardas que atendam ao § 8º-A.
@@ -31,11 +33,11 @@ O TCO é o registro das infrações de menor potencial ofensivo encaminhado aos 
 
 ## O que isso muda para a sua cidade?
 
-Nada muda da noite para o dia. Cada Município precisará avaliar se tem condições de criar a sua polícia municipal, aprovar a lei local e cumprir os requisitos da Constituição e das normas nacionais que virão. Para o cidadão, a tendência é um policiamento mais próximo e integrado — desde que haja planejamento, formação e controle.
+Nada muda da noite para o dia. Cada Município precisará cumprir os requisitos do § 8º-A e obter a acreditação do conselho estadual, que seguirá a padronização nacional ainda a ser definida em lei federal. Para o cidadão, a tendência é um policiamento mais próximo e integrado — desde que haja planejamento, formação e controle.
 
 ## Perguntas frequentes
 
-**A guarda da minha cidade já é polícia municipal?** Não automaticamente. Depende de lei municipal e do cumprimento das condições do § 8º-A.
+**A guarda da minha cidade já é polícia municipal?** Não automaticamente. Depende da acreditação pelo conselho estadual de segurança pública e do cumprimento das demais condições do § 8º-A.
 
 **A guarda pode investigar crimes?** Não. O STF excluiu qualquer atividade de polícia judiciária.
 
