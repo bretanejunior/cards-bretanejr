@@ -4,12 +4,12 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 
 ## Formação
 - Graduação em Direito — Universidade Tiradentes (Unit), concluída no fim de 2015 (TCC 2015: tombamento em Japaratuba/SE)
-- Graduação em História — Universidade Federal de Sergipe (UFS), colação em fevereiro [2022 ou 2023 ?] (TCC 2020: escola pública e cultura popular em Japaratuba)
-- Especialização em Direitos Humanos e Segurança Pública [instituição/ano ?]
+- Graduação em História — Universidade Federal de Sergipe (UFS), colação em fevereiro de 2022 (TCC 2020: escola pública e cultura popular em Japaratuba)
+- Especialização em Direitos Humanos e Segurança Pública — 2019 [instituição ?]
 - Especialização em Direito Previdenciário — Faculdade Guanambi, 2019
 - Especialização em Direito Constitucional [instituição/ano ?]
-- Especialização em Gestão Municipal, com ênfase em Procuradoria Municipal [instituição/ano ?]
-- Técnico em Transações Imobiliárias — 2008 [instituição ?]
+- Especialização em Gestão Municipal, com ênfase em Procuradoria Municipal — 2019 [instituição ?]
+- Técnico em Transações Imobiliárias — Interface Cursos, 2008
 - Em curso: Jornalismo (Unifatecie, último período); Ciências da Religião (UFS); Pedagogia [instituição ?]
 
 ## Atuação
@@ -20,6 +20,9 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 ## Produção (já levantada)
 - Artigo apresentado no III CONFATECIE (2025): TCO pelas guardas municipais e papel do Município na segurança pública
 - TCC Unit 2015; TCC UFS 2020; trabalho Faculdade Guanambi 2019; estudos sobre patrimônio de Japaratuba
+
+## Nome em citações (ABNT, NBR 6023)
+- Formato: SOBRENOME JÚNIOR, Prenome(s) — o "Júnior" acompanha o último sobrenome [nome completo ?]
 
 ## Regras de uso público (OAB, Provimento 205/2021)
 - "Especialista em X" só para as especializações concluídas, com certificado. Nunca "especialista" genérico.
