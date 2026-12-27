@@ -2,7 +2,7 @@
 
 > Preenchido pelo agente `analista-tom-de-voz` a partir de textos e áudios REAIS dele. Enquanto houver `[PREENCHER]`, as tarefas usam o padrão abaixo e pedem amostras.
 
-**Status: EM CONSTRUÇÃO (26/12/2026) — 3 fontes reais; falta texto escrito formal (artigos/posts).** Amostras autênticas usadas até agora: (1) mensagens escritas por ele nesta conversa com o Claude (registro informal); (2) áudio V01_narracao (ritmo; o texto lido foi escrito pelo Claude); (3) vídeo espontâneo de 6 min gravado por ele no carro (25/01/2025), crônica bem-humorada sobre chegar aos 40 — transcrito localmente; a transcrição NÃO fica no repositório (tem nomes de terceiros e assuntos pessoais).
+**Status: QUASE COMPLETO (27/12/2026) — 4 fontes reais (fala informal, áudio, escrita acadêmica e mensagens). Falta o registro intermediário: posts/legendas escritos por ele.** Amostras autênticas usadas até agora: (1) mensagens escritas por ele nesta conversa com o Claude (registro informal); (2) áudio V01_narracao (ritmo; o texto lido foi escrito pelo Claude); (3) vídeo espontâneo de 6 min gravado por ele no carro (25/01/2025), crônica bem-humorada sobre chegar aos 40 — transcrito localmente; a transcrição NÃO fica no repositório (tem nomes de terceiros e assuntos pessoais); (4) seis trabalhos acadêmicos escritos por ele entre 2015 e 2020 (TCC de Direito na Unit, 2015, sobre tombamento em Japaratuba; estudo dirigido da pós em Direito e Gestão Municipal, Faculdade Guanambi, 2019, sobre o Município como empresa para fins previdenciários; TCC de História na UFS, 2020, sobre a escola pública e a memória de Japaratuba, com versões e rascunhos), todos anteriores às ferramentas de IA — fonte autêntica do registro escrito formal.
 Não usados: documentos do Google Drive (a maioria tem cara de texto gerado por IA ou traz dados de clientes) e posts publicados desde 17/11/2026 (gerados pelo Claude). Site, Instagram, Facebook, Threads e X bloquearam a leitura automática.
 Faltam: posts antigos (antes de 17/11/2026), artigos e vídeos em que ele fala espontaneamente.
 
@@ -29,6 +29,24 @@ Faltam: posts antigos (antes de 17/11/2026), artigos e vídeos em que ele fala e
 - **Orgulho local**: cita cidades e a gente de Sergipe (ex.: Itabaiana) com carinho.
 - **Fé presente com naturalidade**: menciona Deus e o Espírito Santo de forma espontânea.
 - **Fala corrida, frases ligadas por "e aí…"**, poucas pausas longas; ritmo de conversa.
+
+
+## Como ele escreve no registro formal (trabalhos de 2015 a 2020)
+- **Voz impessoal**: "percebe-se", "observa-se", "o presente trabalho tem por objetivo", "é sabido que"; às vezes 1ª do plural ("Devemos destacar", "Destacamos"); nunca "eu" nem "você".
+- **Frases longas** (média de 30 palavras; 45–60 nos textos jurídicos), encadeadas por vírgulas e ponto e vírgula, com enumerações extensas.
+- **Conectivos preferidos**: "assim", "pois", "portanto", "no tocante a", "nesse sentido", "dessa forma", "vale ressaltar/vale destacar", "diante de", "acerca de", "através de", "destarte", "tal como já foi falado".
+- **Temas de coração**: Japaratuba e Sergipe, patrimônio e memória, escola pública, Município, previdência e direito público; tom de defesa do interesse coletivo e crítica à omissão do poder público.
+- **Trechos narrativos com afeto** quando conta histórias de pessoas da comunidade ("O que lhe importava não era o dinheiro, mas o ato de educar").
+- Hábito a NÃO copiar no conteúdo das redes: vírgula entre sujeito e verbo ("O sistema de Previdência Social, é…") e frases muito longas.
+
+## Ponte entre os três registros (regra para tudo que for publicado)
+| Registro | Fonte | Usar em |
+| --- | --- | --- |
+| Informal, contador de histórias | vídeo de 25/01/2025, mensagens | ganchos, fechamentos, vídeos gravados, respostas a comentários |
+| Intermediário (o "Dr. Bretane das redes") | **ainda sem amostra própria** | legendas, cards, dicas, LinkedIn |
+| Formal, técnico-acadêmico | trabalhos de 2015–2020 | artigos do blog/site, LinkedIn técnico, pareceres informativos |
+- Nas redes: gancho e fecho no informal ("Pense…", "a gente", "viu?"), miolo com a clareza do formal, mas em frases curtas (até 20 palavras) e com tradução dos termos técnicos.
+- No blog/LinkedIn: pode usar os conectivos dele ("no tocante a", "nesse sentido", "vale destacar") e a estrutura do texto acadêmico, sem juridiquês excessivo e com frases de até 30 palavras.
 
 ## Como levar isso para o conteúdo jurídico (dentro da OAB: discrição e sobriedade)
 - Use "a gente", "Pense!", "viu?" e uma pergunta com "não" no fim **no gancho e no fechamento**; no meio, explicação clara e técnica na medida.
