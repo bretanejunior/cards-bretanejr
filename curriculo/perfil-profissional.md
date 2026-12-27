@@ -22,7 +22,9 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 - TCC Unit 2015; TCC UFS 2020; trabalho Faculdade Guanambi 2019; estudos sobre patrimônio de Japaratuba
 
 ## Nome em citações (ABNT, NBR 6023)
-- Formato: SOBRENOME JÚNIOR, Prenome(s) — o "Júnior" acompanha o último sobrenome [nome completo ?]
+- Nome completo: Bretane Ferreira da Silva Júnior
+- Citação: SILVA JÚNIOR, Bretane Ferreira da
+- Campo "Nome em citações" do Lattes: SILVA JÚNIOR, Bretane Ferreira da; SILVA JÚNIOR, B. F. da; SILVA JÚNIOR, B. F.; BRETANE JÚNIOR
 
 ## Regras de uso público (OAB, Provimento 205/2021)
 - "Especialista em X" só para as especializações concluídas, com certificado. Nunca "especialista" genérico.
