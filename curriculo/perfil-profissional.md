@@ -14,7 +14,7 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 
 ## Atuação
 - Advogado, OAB/SE 10.203 — Bretane Júnior · Sociedade Individual de Advocacia, Aracaju/SE
-- Servidor público municipal de Japaratuba/SE: Guarda Municipal (subinspetor), desde 2017; cedido desde 2024 à Câmara Municipal de Aracaju
+- Servidor público municipal de Japaratuba/SE, desde 2017; cedido desde 2024 à Câmara Municipal de Aracaju (usar sempre esta forma, sem citar o cargo)
 - Assessor parlamentar jurídico — gabinete de vereador, Câmara Municipal de Aracaju, desde 2024
 
 ## Produção (já levantada)
@@ -26,4 +26,4 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 - Nada de superlativos ("o melhor", "referência"), nem promessa de resultado.
 
 ## Rascunho do resumo para o Lattes (revisar)
-Advogado (OAB/SE 10.203), graduado em Direito pela Universidade Tiradentes e em História pela Universidade Federal de Sergipe. Especialista em Direitos Humanos e Segurança Pública, em Direito Previdenciário, em Direito Constitucional e em Gestão Municipal, com ênfase em Procuradoria Municipal. Graduando em Jornalismo (Unifatecie), em Ciências da Religião (UFS) e em Pedagogia. Técnico em Transações Imobiliárias. Assessor parlamentar jurídico na Câmara Municipal de Aracaju. Atua com segurança pública municipal, em especial com as Guardas Municipais, e pesquisa a lavratura do termo circunstanciado de ocorrência pelas guardas e o papel do Município na segurança pública, tema apresentado no III CONFATECIE (2025). Possui ainda estudos sobre patrimônio histórico e cultura popular de Japaratuba/SE.
+Advogado (OAB/SE 10.203), graduado em Direito pela Universidade Tiradentes e em História pela Universidade Federal de Sergipe. Especialista em Direitos Humanos e Segurança Pública, em Direito Previdenciário, em Direito Constitucional e em Gestão Municipal, com ênfase em Procuradoria Municipal. Graduando em Jornalismo (Unifatecie), em Ciências da Religião (UFS) e em Pedagogia. Técnico em Transações Imobiliárias. Assessor parlamentar jurídico na Câmara Municipal de Aracaju. Pesquisa a lavratura do termo circunstanciado de ocorrência pelas guardas e o papel do Município na segurança pública, tema apresentado no III CONFATECIE (2025). Possui ainda estudos sobre patrimônio histórico e cultura popular de Japaratuba/SE.
