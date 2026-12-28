@@ -1,0 +1,20 @@
+:root{--navy:#0D2033;--navy2:#071422;--gold:#C9A66B;--ivory:#F7F3EA;--ink:#1B2430;--muted:#5B6573}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--ivory);line-height:1.65;font-size:18px}
+a{color:#7A5A26}header{background:var(--navy);color:var(--ivory)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;padding:14px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ivory);text-decoration:none}
+.brand img{height:54px}.brand b{display:block;font-family:Arial,sans-serif;letter-spacing:.14em;font-size:17px}
+.brand small{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.12em;color:var(--gold)}
+nav a{color:var(--ivory);text-decoration:none;font-family:Arial,sans-serif;font-size:15px;margin-left:18px}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:var(--ivory);padding:64px 0 72px}
+.hero h1{font-size:40px;line-height:1.2;margin:0 0 14px;font-weight:normal}.hero p{max-width:640px;color:#D9D3C6}
+.btn{display:inline-block;margin-top:18px;padding:12px 22px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-family:Arial,sans-serif;font-size:15px;letter-spacing:.05em}
+main{padding:44px 0 60px}h2{font-weight:normal;font-size:28px;border-bottom:1px solid #D8CBB0;padding-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#fff;border-top:3px solid var(--gold);padding:18px 20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h3{margin:0 0 6px;font-size:20px;font-weight:normal}.card p{margin:0;font-size:16px;color:var(--muted)}
+article h1{font-size:34px;line-height:1.25;font-weight:normal}article .meta{color:var(--muted);font-family:Arial,sans-serif;font-size:14px}
+.aviso{font-size:14px;color:var(--muted);border-left:3px solid var(--gold);padding-left:12px;margin-top:32px}
+footer{background:var(--navy2);color:#B9B2A3;font-family:Arial,sans-serif;font-size:13px;padding:26px 0}footer a{color:var(--gold)}
+@media(max-width:600px){.hero h1{font-size:30px}nav{display:flex;flex-wrap:wrap;gap:6px 16px}nav a{margin:0}.brand small{font-size:9px}body{font-size:17px}}
