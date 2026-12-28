@@ -9,7 +9,7 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 - Especialização em Direito Previdenciário (lato sensu, 720 h) — Faculdade Facuminas de Pós-Graduação, 07/2022 a 01/2023 (certificado de 06/02/2023; dispensado de TCC, Res. CNE/CES 1/2018)
 - Especialização em Direito e Gestão Municipal (lato sensu, 360 h) — Centro Universitário FG (UNIFG), Guanambi/BA, 04/2017 a 01/2019 (certificado de 23/05/2019). TCC: O instituto do tombamento e a efetividade do interesse público no Município de Japaratuba-SE
 - Técnico em Transações Imobiliárias — Interface Cursos, 2008
-- Em curso, todas na Unifatecie: Jornalismo (último período), Ciências da Religião e Pedagogia
+- Em curso: Ciências da Religião na Universidade Federal de Sergipe (UFS); Jornalismo (último período) e Pedagogia na Unifatecie
 
 ## Formação complementar (cursos livres de curta duração)
 - Educação Inclusiva (formação continuada em Educação), 60 h — WR Educacional, 29/12/2021 a 01/01/2022
@@ -36,4 +36,4 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 - Nada de superlativos ("o melhor", "referência"), nem promessa de resultado.
 
 ## Rascunho do resumo para o Lattes (revisar)
-Advogado (OAB/SE 10.203), graduado em Direito pela Universidade Tiradentes e em História pela Universidade Federal de Sergipe. Especialista em Direito e Gestão Municipal (UNIFG) e em Direitos Humanos e Segurança Pública e em Direito Previdenciário (Facuminas). Graduando em Jornalismo, em Ciências da Religião e em Pedagogia pela Unifatecie. Técnico em Transações Imobiliárias. Assessor parlamentar jurídico na Câmara Municipal de Aracaju. Pesquisa a lavratura do termo circunstanciado de ocorrência pelas guardas e o papel do Município na segurança pública, tema apresentado no III CONFATECIE (2025). Possui ainda estudos sobre patrimônio histórico e cultura popular de Japaratuba/SE.
+Advogado (OAB/SE 10.203), graduado em Direito pela Universidade Tiradentes e em História pela Universidade Federal de Sergipe. Especialista em Direito e Gestão Municipal (UNIFG) e em Direitos Humanos e Segurança Pública e em Direito Previdenciário (Facuminas). Graduando em Ciências da Religião pela Universidade Federal de Sergipe e em Jornalismo e em Pedagogia pela Unifatecie. Técnico em Transações Imobiliárias. Assessor parlamentar jurídico na Câmara Municipal de Aracaju. Pesquisa a lavratura do termo circunstanciado de ocorrência pelas guardas e o papel do Município na segurança pública, tema apresentado no III CONFATECIE (2025). Possui ainda estudos sobre patrimônio histórico e cultura popular de Japaratuba/SE.

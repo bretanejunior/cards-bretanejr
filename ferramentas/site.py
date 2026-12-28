@@ -95,7 +95,8 @@ page("sobre.html", "Sobre · Bretane Júnior", "Formação e atuação do advoga
 <li>Especialista em Direito e Gestão Municipal — Centro Universitário FG (UNIFG, 2019)</li>
 <li>Especialista em Direito Previdenciário — Faculdade Facuminas (2023)</li>
 <li>Especialista em Direitos Humanos e Segurança Pública — Faculdade Facuminas</li>
-<li>Graduando em Jornalismo, em Ciências da Religião e em Pedagogia — Unifatecie</li></ul>
+<li>Graduando em Ciências da Religião — Universidade Federal de Sergipe (UFS)</li>
+<li>Graduando em Jornalismo e em Pedagogia — Unifatecie</li></ul>
 <h3>Atuação e pesquisa</h3><p>Atua como assessor parlamentar jurídico na Câmara Municipal de Aracaju e pesquisa o papel do Município na segurança pública, com trabalho apresentado no III CONFATECIE (2025) sobre a lavratura do termo circunstanciado de ocorrência pelas guardas municipais. Possui ainda estudos sobre patrimônio histórico e cultura popular de Japaratuba/SE.</p>""")
 page("producao.html", "Produção acadêmica · Bretane Júnior", "Trabalhos acadêmicos e pesquisas de Bretane Ferreira da Silva Júnior.", """<h2>Produção acadêmica</h2>
 <ul><li>SILVA JÚNIOR, Bretane Ferreira da. <em>Legalidade do TCO pelas guardas municipais e papel do Município na segurança pública.</em> Trabalho apresentado no III CONFATECIE, 2025.</li>
