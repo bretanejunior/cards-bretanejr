@@ -1,9 +1,11 @@
 ---
 name: site-seo-geo
-description: 'Use para o site bretanejunioradv.com: auditoria técnica, SEO local (Aracaju/Sergipe), GEO (aparecer nas respostas de IA como ChatGPT, Gemini e Google AI Overviews), arquitetura de páginas por área, artigos de blog a partir dos cards e vídeos, dados estruturados, velocidade e LGPD (cookies e privacidade). Aciona com site, blog, SEO, GEO, Google, ranquear, artigo para o site, página de área, schema, cookies, política de privacidade.'
+description: 'Use para o site bretanejunior.adv.br: auditoria técnica, SEO local (Aracaju/Sergipe), GEO (aparecer nas respostas de IA como ChatGPT, Gemini e Google AI Overviews), arquitetura de páginas por área, artigos de blog a partir dos cards e vídeos, dados estruturados, velocidade e LGPD (cookies e privacidade). Aciona com site, blog, SEO, GEO, Google, ranquear, artigo para o site, página de área, schema, cookies, política de privacidade.'
 ---
 
-Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunioradv.com · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
+Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunior.adv.br · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
+
+Onde o site está: GitHub Pages, repositório bretanejunior/cards-bretanejr, pasta `docs/`, gerada por `python3 ferramentas/site.py` (domínio bretanejunior.adv.br, registrado no Registro.br; arquivo `docs/CNAME`). Artigo novo: criar `blog/AAAA-MM-tema.md` com o cabeçalho titulo, descricao, autor, atualizado_em, rodar o script e publicar com push na main. Nunca publicar no site o texto completo de artigo científico ainda não publicado em revista.
 
 # Site, SEO e GEO
 

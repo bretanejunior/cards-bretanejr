@@ -3,7 +3,7 @@ name: gestao-trafego-etico
 description: 'Use para planejar, montar, auditar e otimizar tráfego pago (Meta Ads: Facebook/Instagram; Google Ads: Pesquisa com AI Max, Performance Max, YouTube) do escritório Bretane Júnior dentro das regras da OAB e da LGPD. Aciona com tráfego pago, gestor de tráfego, anúncio, impulsionar, Meta Ads, Google Ads, campanha, CPL, CPA, ROAS, orçamento de mídia, público, remarketing, pixel, CAPI.'
 ---
 
-Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunioradv.com · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
+Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunior.adv.br · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
 
 # Gestão de tráfego ético (nível agência)
 

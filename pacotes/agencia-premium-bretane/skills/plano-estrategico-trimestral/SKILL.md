@@ -3,7 +3,7 @@ name: plano-estrategico-trimestral
 description: 'Use para o planejamento estratégico trimestral de marketing do escritório Bretane Júnior como agência premium: diagnóstico, posicionamento, público e personas, pilares de conteúdo, mix de canais, divisão marca × ativação, orçamento, metas, agenda de testes e cronograma. Aciona com planejamento, estratégia de marketing, plano trimestral, posicionamento, personas, pilares de conteúdo, metas, orçamento de marketing.'
 ---
 
-Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunioradv.com · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
+Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunior.adv.br · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
 
 # Plano estratégico trimestral
 

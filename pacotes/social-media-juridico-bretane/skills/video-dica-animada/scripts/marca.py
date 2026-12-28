@@ -286,7 +286,7 @@ def apresentacao():
 
 
 # ================================================================ cards novos com as artes
-CONT = dict(insta="@bretanejr", site="bretanejunioradv.com")
+CONT = dict(insta="@bretanejr", site="bretanejunior.adv.br")
 AREAS = ["Direito Previdenciário", "Direito Público e Gestão Municipal", "Servidores Públicos",
          "Segurança Pública", "Consumidor e Bancário", "Família e Sucessões", "Direito Eclesiástico", "Imobiliário e Contratos"]
 

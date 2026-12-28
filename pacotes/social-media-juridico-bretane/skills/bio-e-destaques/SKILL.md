@@ -7,7 +7,7 @@ description: Use para escrever ou revisar a bio e os perfis do escritório Breta
 
 ## Antes de escrever
 - Leia o perfil de voz (skill `tom-de-voz`) e `modelos/aprendizados.md`.
-- Dados fixos: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · site bretanejunioradv.com · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário.
+- Dados fixos: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · site bretanejunior.adv.br · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário.
 
 ## Bio (por rede)
 | Rede | Limite | Foco |

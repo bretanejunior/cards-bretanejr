@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://bretanejunior.github.io/cards-bretanejr/sitemap.xml
+Sitemap: https://bretanejunior.adv.br/sitemap.xml

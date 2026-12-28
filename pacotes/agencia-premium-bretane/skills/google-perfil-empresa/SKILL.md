@@ -3,7 +3,7 @@ name: google-perfil-empresa
 description: 'Use para o Google Perfil da Empresa (Google Maps/Busca) do escritório Bretane Júnior: criação ou revisão da ficha, categorias, descrição, fotos, posts semanais, perguntas e respostas e respostas a avaliações, dentro das regras da OAB. Aciona com Google Meu Negócio, Google Perfil da Empresa, Google Maps, ficha do Google, avaliações, reviews, nota no Google, aparecer no mapa.'
 ---
 
-Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunioradv.com · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
+Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunior.adv.br · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
 
 # Google Perfil da Empresa
 

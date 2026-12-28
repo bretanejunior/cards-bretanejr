@@ -93,7 +93,7 @@ def cenas_html(d):
     out.append(pagina(f'<div class="f navy cta">{topo(area, True, "z")}<div class="mid"><h1>{cta}</h1><div class="gl"></div>'
                       f'<div class="sub">Salve e mande para quem precisa saber.</div></div>'
                       f'<div class="disc">Conteúdo de caráter informativo. Cada situação exige análise individual por profissional habilitado.<br>'
-                      f'Bretane Júnior · OAB/SE 10.203 · bretanejunioradv.com</div></div>'))
+                      f'Bretane Júnior · OAB/SE 10.203 · bretanejunior.adv.br</div></div>'))
     return out
 
 

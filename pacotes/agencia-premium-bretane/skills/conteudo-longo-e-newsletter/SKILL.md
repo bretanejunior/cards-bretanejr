@@ -3,7 +3,7 @@ name: conteudo-longo-e-newsletter
 description: 'Use para conteúdo de profundidade e relacionamento do escritório Bretane Júnior: newsletter por e-mail, roteiros de vídeo longo para YouTube, lives de dúvidas, podcast/cortes, e reaproveitamento de um conteúdo em vários formatos, com acessibilidade (legendas e descrição de imagem). Aciona com newsletter, e-mail marketing, YouTube longo, live, podcast, cortes, reaproveitar conteúdo, acessibilidade, legenda, texto alternativo.'
 ---
 
-Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunioradv.com · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
+Escritório: Bretane Júnior · Sociedade Individual de Advocacia · OAB/SE 10.203 · Aracaju/SE · bretanejunior.adv.br · @bretanejr. Áreas: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público, Direito Eclesiástico, Imobiliário, Golpes e Fraudes, Direito Digital. Repositório de trabalho: bretanejunior/cards-bretanejr (GitHub). Identidade: azul-marinho #0D2033, dourado #B8925A/#C9A46A, marfim #F5F0E6; fontes Playfair Display, Montserrat, Cinzel; símbolo oficial da coluna com B e J (ferramentas/marca.py).
 
 # Conteúdo longo, newsletter e reaproveitamento
 

@@ -7,8 +7,8 @@ from marca import simbolo
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(R, "docs")
 # Endereço atual do site. Quando o domínio for registrado, trocar aqui e criar o CNAME.
-DOM = os.environ.get("SITE_DOM", "https://bretanejunior.github.io/cards-bretanejr")
-CNAME = os.environ.get("SITE_CNAME", "")
+DOM = os.environ.get("SITE_DOM", "https://bretanejunior.adv.br")
+CNAME = os.environ.get("SITE_CNAME", "bretanejunior.adv.br")
 open(os.path.join(D, "img", "simbolo.svg"), "w").write(simbolo(270, uid="w"))
 CSS = """:root{--navy:#0D2033;--navy2:#071422;--gold:#C9A66B;--ivory:#F7F3EA;--ink:#1B2430;--muted:#5B6573}
 *{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--ivory);line-height:1.65;font-size:18px}
@@ -70,17 +70,21 @@ for f in sorted(os.listdir(os.path.join(R, "blog"))):
 lst = "".join(f'<div class="card"><h3><a href="{s}.html">{html.escape(m["titulo"])}</a></h3><p>{html.escape(m["descricao"])}</p></div>' for s, m in posts[::-1])
 page("blog/index.html", "Blog · Bretane Júnior", "Artigos informativos sobre Direito Público, segurança pública municipal, previdência e direitos do cidadão.", f"<h2>Blog</h2><div class='cards'>{lst}</div>")
 # ---------- páginas
-AREAS = [("Direito Previdenciário","Aposentadorias, benefícios por incapacidade, BPC/LOAS, pensões e revisões junto ao INSS."),
- ("Direito Público e Municipal","Assessoria a Municípios e órgãos públicos, licitações, servidores e processo legislativo."),
- ("Segurança pública municipal","Estudo e assessoria sobre guardas e polícias municipais, à luz da EC nº 142/2026 e da Lei nº 13.022/2014."),
- ("Direito do Consumidor e Bancário","Contratos, cobranças indevidas, fraudes e negativação."),
- ("Direito Cível","Contratos, responsabilidade civil, cobranças e procedimentos em geral.")]
+AREAS = [("Direito do Consumidor e Bancário","Contratos, cobranças indevidas, juros, negativação e direitos do consumidor."),
+ ("Direito Previdenciário","Aposentadorias, benefícios por incapacidade, BPC/LOAS, pensões e revisões junto ao INSS."),
+ ("Família e Sucessões","Divórcio, guarda, pensão alimentícia, inventário e partilha."),
+ ("Servidor Público","Direitos, vantagens, processos disciplinares e aposentadoria de servidores."),
+ ("Direito Público e Municipal","Assessoria a Municípios e órgãos públicos, processo legislativo e segurança pública municipal."),
+ ("Direito Eclesiástico","Organização jurídica de igrejas e organizações religiosas."),
+ ("Direito Imobiliário","Compra e venda, contratos, regularização e locação de imóveis."),
+ ("Golpes e Fraudes","Orientação sobre golpes bancários, PIX e fraudes contra o consumidor."),
+ ("Direito Digital","Proteção de dados (LGPD), crimes e conflitos no ambiente digital.")]
 cards = "".join(f'<div class="card"><h3>{a}</h3><p>{d}</p></div>' for a, d in AREAS)
 hero = """<section class="hero"><div class="wrap"><h1>Direito explicado com clareza, para você decidir com segurança.</h1>
-<p>Advocacia em Aracaju/SE, com atuação em Direito Previdenciário, Direito Público e Municipal e segurança pública municipal.</p>
+<p>Advocacia em Aracaju/SE, com atuação em Direito do Consumidor e Bancário, Previdenciário, Família, Servidor Público e Direito Público e Municipal.</p>
 <a class="btn" href="blog/index.html">Leia os artigos</a></div></section>"""
 ult = "".join(f'<div class="card"><h3><a href="blog/{s}.html">{html.escape(m["titulo"])}</a></h3><p>{html.escape(m["descricao"])}</p></div>' for s, m in posts[::-1][:3])
-page("index.html", "Bretane Júnior · Sociedade Individual de Advocacia · Aracaju/SE", "Advocacia em Aracaju/SE: Direito Previdenciário, Direito Público e Municipal e segurança pública municipal. OAB/SE 10.203.",
+page("index.html", "Bretane Júnior · Sociedade Individual de Advocacia · Aracaju/SE", "Advocacia em Aracaju/SE: Consumidor e Bancário, Previdenciário, Família e Sucessões, Servidor Público e Direito Público e Municipal. OAB/SE 10.203.",
      f"<h2>Áreas de atuação</h2><div class='cards'>{cards}</div><h2 style='margin-top:40px'>Últimos artigos</h2><div class='cards'>{ult}</div>", hero)
 page("atuacao.html", "Áreas de atuação · Bretane Júnior", "Áreas de atuação do escritório Bretane Júnior, em Aracaju/SE.", f"<h2>Áreas de atuação</h2><div class='cards'>{cards}</div>")
 page("sobre.html", "Sobre · Bretane Júnior", "Formação e atuação do advogado Bretane Ferreira da Silva Júnior, OAB/SE 10.203.", """<h2>Sobre</h2>
@@ -100,7 +104,7 @@ page("producao.html", "Produção acadêmica · Bretane Júnior", "Trabalhos aca
 <p>Versões atualizadas desses trabalhos estão em preparação para publicação em periódicos científicos.</p>""")
 page("contato.html", "Contato · Bretane Júnior", "Canais oficiais do escritório Bretane Júnior.", """<h2>Contato</h2>
 <p>Atendimento somente pelos canais oficiais do escritório.</p>
-<ul><li>Instagram: <a href="https://www.instagram.com/bretanejr/">@bretanejr</a></li></ul>
+<ul><li>Instagram: <a href="https://www.instagram.com/bretanejr/">@bretanejr</a></li><li>Site: bretanejunior.adv.br</li></ul>
 <p class="aviso">O escritório não presta consultoria por comentários públicos e não solicita pagamentos por mensagens. Desconfie de contatos em nome do advogado fora dos canais oficiais.</p>""")
 page("privacidade.html", "Privacidade · Bretane Júnior", "Aviso de privacidade do site.", """<h2>Aviso de privacidade</h2>
 <p>Este site é apenas informativo. Ele não usa cookies de rastreamento, não tem formulários e não coleta dados pessoais de quem o visita.</p>

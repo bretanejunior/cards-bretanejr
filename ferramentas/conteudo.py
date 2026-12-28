@@ -249,4 +249,4 @@ dict(id="P24", tipo="post", area="Direito Administrativo", titulo="Seu imóvel v
  hashtags="#desapropriacao #imovel #direitoadministrativo #indenizacao "+HASHTAGS_BASE),
 ]
 
-CONTATO = dict(insta="@bretanejr", site="bretanejunioradv.com", email="bretanejunior@gmail.com", oab="OAB/SE 10.203")
+CONTATO = dict(insta="@bretanejr", site="bretanejunior.adv.br", email="bretanejunior@gmail.com", oab="OAB/SE 10.203")

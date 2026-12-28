@@ -58,7 +58,7 @@ def capa(w, h, foto=True, scale=1.0):
 <div class="bs" style="font-size:{int(21*s)}px;margin-top:{int(14*s)}px">SOCIEDADE INDIVIDUAL DE ADVOCACIA</div></div></div>
 <div class="gl" style="margin:{int(30*s)}px 0 {int(24*s)}px"></div>
 <div style="font-size:{int(21*s)}px;letter-spacing:.06em;opacity:.85;max-width:{int(900*s)}px;line-height:1.6">{areas}</div>
-<div style="font-size:{int(20*s)}px;letter-spacing:.2em;color:#C9A46A;margin-top:{int(18*s)}px">OAB/SE 10.203 · @bretanejr · bretanejunioradv.com</div></div></div></div>""")
+<div style="font-size:{int(20*s)}px;letter-spacing:.2em;color:#C9A46A;margin-top:{int(18*s)}px">OAB/SE 10.203 · @bretanejr · bretanejunior.adv.br</div></div></div></div>""")
 
 DESTAQUES = [("Quem sou","balanca"),("Consumidor","carrinho"),("INSS","ampulheta"),("Família","familia"),
              ("Igrejas","igreja"),("Concursos","coluna"),("Dúvidas","pergunta"),("Contratos","documento")]
