@@ -5,7 +5,7 @@ Informado por ele em 27/12/2026. Itens com [?] faltam confirmar (instituição, 
 ## Formação
 - Bacharelado em Direito — Universidade Tiradentes (Unit), Aracaju/SE; conclusão em 23/12/2015, colação de grau em 22/01/2016 (TCC 2015: tombamento em Japaratuba/SE)
 - Licenciatura em História (EaD, polo Japaratuba/SE) — Universidade Federal de Sergipe (UFS); ingresso 2014.2, colação de grau em fevereiro de 2022 (TCC 2020: escola pública e cultura popular em Japaratuba)
-- Especialização em Direitos Humanos e Segurança Pública — Faculdade Facuminas de Pós-Graduação, 2022–2023 (mesmo período da de Previdenciário, conforme declaração de pagamento; carga horária a confirmar)
+- Especialização em Direitos Humanos e Segurança Pública — Faculdade Facuminas de Pós-Graduação, concluída em 2023 (carga horária a confirmar)
 - Especialização em Direito Previdenciário (lato sensu, 720 h) — Faculdade Facuminas de Pós-Graduação, 07/2022 a 01/2023 (certificado de 06/02/2023; dispensado de TCC, Res. CNE/CES 1/2018)
 - Especialização em Direito e Gestão Municipal (lato sensu, 360 h) — Centro Universitário FG (UNIFG), Guanambi/BA, 04/2017 a 01/2019 (certificado de 23/05/2019). TCC: O instituto do tombamento e a efetividade do interesse público no Município de Japaratuba-SE
 - Técnico em Transações Imobiliárias — Interface Cursos, 2008
