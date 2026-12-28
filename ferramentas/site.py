@@ -6,7 +6,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from marca import simbolo
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(R, "docs")
-DOM = "https://bretanejunioradv.com"
+# Endereço atual do site. Quando o domínio for registrado, trocar aqui e criar o CNAME.
+DOM = os.environ.get("SITE_DOM", "https://bretanejunior.github.io/cards-bretanejr")
+CNAME = os.environ.get("SITE_CNAME", "")
 open(os.path.join(D, "img", "simbolo.svg"), "w").write(simbolo(270, uid="w"))
 CSS = """:root{--navy:#0D2033;--navy2:#071422;--gold:#C9A66B;--ivory:#F7F3EA;--ink:#1B2430;--muted:#5B6573}
 *{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--ivory);line-height:1.65;font-size:18px}
@@ -109,5 +111,7 @@ hoje = datetime.date.today().isoformat()
 open(os.path.join(D, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{DOM}/{u}</loc><lastmod>{hoje}</lastmod></url>" for u in urls) + "</urlset>")
 open(os.path.join(D, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOM}/sitemap.xml\n")
 open(os.path.join(D, ".nojekyll"), "w").write("")
-open(os.path.join(D, "CNAME"), "w").write("bretanejunioradv.com\n")
+cn = os.path.join(D, "CNAME")
+if CNAME: open(cn, "w").write(CNAME + "\n")
+elif os.path.exists(cn): os.remove(cn)
 print("ok", len(posts), "post(s)")
