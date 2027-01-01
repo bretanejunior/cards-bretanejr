@@ -11,14 +11,14 @@ P26;2;Terça;Post único;Motoristas e Entregadores;Motorista e entregador de app
 P07;2;Quarta;Carrossel;Direito à Saúde;Plano de saúde pode cancelar seu contrato por atraso?;P07_01.png | P07_02.png | P07_03.png | P07_04.png | P07_05.png | P07_06.png;publicado;27/11/2026
 P08;2;Quinta;Post único;Direito do Consumidor;Comprou pela internet e o produto não chegou?;P08_01.png;publicado;28/11/2026
 P09;2;Sexta;Post único;Direito Previdenciário;Adicional de 25% na aposentadoria: quem tem direito?;P09_01.png;publicado;30/11/2026
-S02;2;Sexta (story);Story;Caixa de perguntas;Qual é a sua dúvida sobre aposentadoria ou INSS?;S02_01.png;disponível;
+S02;2;Sexta (story);Story;Caixa de perguntas;Qual é a sua dúvida sobre aposentadoria ou INSS?;S02_01.png;publicado;01/01/2027
 P10;2;Sábado;Carrossel;Sucessões;Inventário: por onde começar?;P10_01.png | P10_02.png | P10_03.png | P10_04.png | P10_05.png | P10_06.png;publicado;01/12/2026
 P11;3;Segunda;Carrossel;Direito Bancário;Seguro embutido no financiamento? Pode ser venda casada.;P11_01.png | P11_02.png | P11_03.png | P11_04.png | P11_05.png | P11_06.png;publicado;02/12/2026
 P12;3;Terça;Post único;Direito do Consumidor;Carro com defeito que só apareceu depois da compra?;P12_01.png;publicado;03/12/2026
 P13;3;Quarta;Carrossel;Direito de Família;Mãe ou pai de criação pode constar no registro?;P13_01.png | P13_02.png | P13_03.png | P13_04.png | P13_05.png | P13_06.png;publicado;04/12/2026
 P14;3;Quinta;Carrossel;Direito Eclesiástico;Sua igreja está com estatuto e atas em dia?;P14_01.png | P14_02.png | P14_03.png | P14_04.png | P14_05.png | P14_06.png;publicado;05/12/2026
 P15;3;Sexta;Post único;Direito Previdenciário;O INSS negou ou cortou seu auxílio-doença?;P15_01.png;publicado;07/12/2026
-S03;3;Sexta (story);Story;Quiz;Verdadeiro ou falso: a pensão acaba automaticamente quando o filho faz 18 anos.;S03_01.png | S03_02.png;disponível;
+S03;3;Sexta (story);Story;Quiz;Verdadeiro ou falso: a pensão acaba automaticamente quando o filho faz 18 anos.;S03_01.png | S03_02.png;publicado;01/01/2027
 P16;3;Sábado;Post único;Direito Bancário;Golpe dentro da agência bancária: de quem é a responsabilidade?;P16_01.png;publicado;08/12/2026
 P17;4;Segunda;Post único;Direito Imobiliário;Contrato de gaveta: quem não registra não é dono.;P17_01.png;publicado;09/12/2026
 P18;4;Terça;Post único;Direito de Família;Filho fez 18 anos: a pensão acaba automaticamente?;P18_01.png;publicado;10/12/2026
@@ -26,7 +26,7 @@ P19;4;Quarta;Post único;Associações e Cooperativas;Excluído de cooperativa o
 P20;4;Quinta;Post único;Direito do Consumidor;Acidente em corrida por aplicativo: quem responde?;P20_01.png;publicado;12/12/2026
 P21;4;Sexta;Carrossel;Direito Previdenciário;Trabalhou na roça e na cidade? Conheça a aposentadoria híbrida.;P21_01.png | P21_02.png | P21_03.png | P21_04.png | P21_05.png | P21_06.png;publicado;14/12/2026
 P22;4;Sábado;Post único;Direito do Consumidor;Consórcio vendido como “carro garantido em 7 dias”?;P22_01.png;publicado;18/12/2026
-S04;4;Sábado (story);Story;Dica rápida;Dica da semana: guarde TODOS os comprovantes, prints e protocolos.;S04_01.png;disponível;
+S04;4;Sábado (story);Story;Dica rápida;Dica da semana: guarde TODOS os comprovantes, prints e protocolos.;S04_01.png;publicado;01/01/2027
 P23;5;Segunda;Post único;Direito de Família;Separou e o ex ficou morando sozinho no imóvel do casal?;P23_01.png;publicado;19/12/2026
 P24;5;Terça;Post único;Direito Administrativo;Seu imóvel vai ser desapropriado?;P24_01.png;publicado;21/12/2026
 P25;5;Quarta;Carrossel;Motoristas e Entregadores;Motorista ou entregador bloqueado no aplicativo?;P25_01.png | P25_02.png | P25_03.png | P25_04.png | P25_05.png | P25_06.png;publicado;22/12/2026
@@ -38,7 +38,7 @@ P31;6;Terça;Post único;Golpes e Fraudes;Golpe do falso advogado: proteja-se.;P
 P32;6;Quarta;Carrossel;Direito Digital;Instagram hackeado ou bloqueado sem motivo?;P32_01.png | P32_02.png | P32_03.png | P32_04.png | P32_05.png | P32_06.png;publicado;29/12/2026
 P33;6;Quinta;Post único;Direito Digital;Seus dados vazaram. Isso gera indenização?;P33_01.png;publicado;30/12/2026
 P34;6;Sexta;Post único;Propriedade Intelectual;Sua marca é sua? Só se estiver registrada no INPI.;P34_01.png;publicado;31/12/2026
-P35;6;Sábado;Carrossel;Direito Imobiliário;Usucapião: dá para fazer em cartório?;P35_01.png | P35_02.png | P35_03.png | P35_04.png | P35_05.png | P35_06.png;disponível;
+P35;6;Sábado;Carrossel;Direito Imobiliário;Usucapião: dá para fazer em cartório?;P35_01.png | P35_02.png | P35_03.png | P35_04.png | P35_05.png | P35_06.png;publicado;01/01/2027
 P36;7;Segunda;Carrossel;Superendividamento;Dívidas maiores que o salário? Existe a Lei do Superendividamento.;P36_01.png | P36_02.png | P36_03.png | P36_04.png | P36_05.png | P36_06.png;disponível;
 P38;7;Terça;Post único;Direito à Saúde;Plano de saúde pode limitar as terapias para autismo?;P38_01.png;disponível;
 P39;7;Quarta;Post único;Direito do Trabalho;O INSS deu alta, mas a empresa diz que você não pode voltar?;P39_01.png;disponível;
